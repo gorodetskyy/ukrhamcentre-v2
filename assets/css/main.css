@@ -194,8 +194,32 @@ html.is-switching-lang main {
   color: var(--text-primary);
 }
 
+.band--paper {
+  background-color: var(--surface-paper);
+  color: var(--text-primary);
+  border-top: 1px solid var(--border-paper);
+}
+
 .band--white h2,
+.band--paper h2,
 .page-hero h1 {
+  color: var(--accent-primary);
+}
+
+.band--paper .editorial-card {
+  background-color: var(--surface-page);
+  border-color: var(--border-paper);
+}
+
+.band--paper .faq-list {
+  border-top-color: var(--border-paper);
+}
+
+.band--paper .faq-item {
+  border-bottom-color: var(--border-paper);
+}
+
+.band--paper .faq-item summary::after {
   color: var(--accent-primary);
 }
 
@@ -272,8 +296,8 @@ html.is-switching-lang main {
 }
 
 .page-hero {
-  background-color: var(--surface-page);
-  border-bottom: 1px solid var(--border-default);
+  background-color: var(--surface-paper);
+  border-bottom: 1px solid var(--border-paper);
   padding-block: clamp(2.5rem, 5vw, 4.25rem);
 }
 
