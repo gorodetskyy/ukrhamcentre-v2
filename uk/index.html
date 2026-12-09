@@ -37,40 +37,181 @@
 <body>
   <a class="skip-link" href="#main-content">Перейти до основного змісту</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-link" href="./">
-        <img class="brand-logo" src="../assets/images/ham-logo.jpg" alt="Офіційна кругла емблема Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM)" width="44" height="44">
-        <span class="brand-text">
+  <header class="site-header" data-site-header>
+    <div class="header-bar">
+      <div class="container header-inner">
+        <a class="brand-link" href="./">
+          <img class="brand-logo" src="../assets/images/ham-logo.jpg" alt="Офіційна кругла емблема Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM)" width="40" height="40">
           <span class="brand-name">Ukrainian HAM</span>
-          <span class="brand-sub">Спадщина, мистецтво і музика</span>
-        </span>
-      </a>
-
-      <nav class="desktop-nav" aria-label="Основна навігація">
-        <a href="./about/">Про нас</a>
-          <a href="./programmes/">Напрямки</a>
-          <a href="./projects/">Проєкти</a>
-          <a href="./events/">Події</a>
-          <a href="./volunteer/">Волонтерство</a>
-          <a href="./digest/">Дайджест</a>
-          <a href="./contact/">Контакти</a>
-      </nav>
-
-      <div class="header-actions">
-        <a class="lang-toggle" href="../en/" data-lang-switch="en" data-active-lang="uk" aria-label="Switch language to English (Перемкнути на англійську)">
-          <span class="lang-thumb" aria-hidden="true"></span>
-          <span class="lang-opt lang-opt--en">EN</span>
-          <span class="lang-opt lang-opt--uk" aria-current="true">UK</span>
         </a>
-        <a class="btn btn--crimson btn--sm header-cta" href="./donate/">Підтримати</a>
-        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Відкрити меню навігації">
-          <span class="menu-icon" aria-hidden="true">
-            <span></span>
-            <span></span>
-            <span></span>
-          </span>
-        </button>
+
+        <nav class="desktop-nav" aria-label="Основна навігація">
+          <a href="./about/" data-mega-trigger="about" aria-haspopup="true" aria-expanded="false">Про нас</a>
+            <a href="./programmes/" data-mega-trigger="programmes" aria-haspopup="true" aria-expanded="false">Напрямки</a>
+            <a href="./projects/" data-mega-trigger="projects" aria-haspopup="true" aria-expanded="false">Проєкти</a>
+            <a href="./events/" data-mega-trigger="events" aria-haspopup="true" aria-expanded="false">Події</a>
+            <a href="./volunteer/" data-mega-trigger="volunteer" aria-haspopup="true" aria-expanded="false">Волонтерство</a>
+            <a href="./digest/" data-mega-trigger="digest" aria-haspopup="true" aria-expanded="false">Дайджест</a>
+            <a href="./contact/" data-mega-trigger="contact" aria-haspopup="true" aria-expanded="false">Контакти</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="lang-toggle" href="../en/" data-lang-switch="en" data-active-lang="uk" aria-label="Switch language to English (Перемкнути на англійську)">
+            <span class="lang-thumb" aria-hidden="true"></span>
+            <span class="lang-opt lang-opt--en">EN</span>
+            <span class="lang-opt lang-opt--uk" aria-current="true">UA</span>
+          </a>
+          <a class="btn btn--crimson btn--sm header-cta" href="./donate/">Підтримати</a>
+          <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Відкрити меню навігації">
+            <span class="menu-icon" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-mega" id="nav-mega" aria-hidden="true">
+      <div class="nav-mega__clip">
+        <div class="container nav-mega__inner">
+          <div class="nav-mega__panel" data-mega-panel="about" hidden>
+  <div class="nav-mega__layout">
+    <div class="nav-mega__intro">
+      <a class="nav-mega__title" href="./about/">Про нас</a>
+      <p class="nav-mega__summary">Наша історія, місія, доказова база Creative Health та управління у UK.</p>
+      <a class="nav-mega__all" href="./about/">Усе про Ukrainian HAM</a>
+    </div>
+    <ul class="nav-mega__topics">
+      <li><a href="./about/#who-we-are">Хто ми</a></li>
+                <li><a href="./about/#mission">Наша місія та візія</a></li>
+                <li><a href="./about/#who-benefits">Для кого ми працюємо</a></li>
+                <li><a href="./about/#evidence">Доказова база Creative Health</a></li>
+                <li><a href="./about/#community">Наша громада в Кембриджі</a></li>
+                <li><a href="./governance/">Управління та Конституція</a></li>
+                <li><a href="./governance/#objects">Благодійні цілі (Objects)</a></li>
+                <li><a href="./governance/#policies">Public Benefit і політики</a></li>
+    </ul>
+  </div>
+</div>
+
+          <div class="nav-mega__panel" data-mega-panel="programmes" hidden>
+  <div class="nav-mega__layout">
+    <div class="nav-mega__intro">
+      <a class="nav-mega__title" href="./programmes/">Напрямки</a>
+      <p class="nav-mega__summary">Шість основних напрямків, що поєднують підтримку громади з українською культурою.</p>
+      <a class="nav-mega__all" href="./programmes/">Усі 6 основних напрямків</a>
+    </div>
+    <ul class="nav-mega__topics">
+      <li><a href="./programmes/#integration">Інтеграція і соціалізація</a></li>
+                <li><a href="./programmes/#community-development">Розвиток громади і волонтерство</a></li>
+                <li><a href="./programmes/#heritage-art-music">Культурна спадщина, мистецтво і музика</a></li>
+                <li><a href="./programmes/#language-culture">Мова та культура</a></li>
+                <li><a href="./programmes/#women-children-festivals">Фестивалі, жінки та діти</a></li>
+                <li><a href="./programmes/#older-people">Люди старшого віку та інтеграція</a></li>
+    </ul>
+  </div>
+</div>
+
+          <div class="nav-mega__panel" data-mega-panel="projects" hidden>
+  <div class="nav-mega__layout">
+    <div class="nav-mega__intro">
+      <a class="nav-mega__title" href="./projects/">Проєкти</a>
+      <p class="nav-mega__summary">Шістнадцять реальних ініціатив, реалізованих у Кембриджі з листопада 2022 року.</p>
+      <a class="nav-mega__all" href="./projects/">Переглянути всі 16 проєктів</a>
+    </div>
+    <ul class="nav-mega__topics nav-mega__topics--cols-3">
+      <li><a href="./projects/#coffeehouse">Історично-літературна кав&#39;ярня</a></li>
+                <li><a href="./projects/#white-bird">Літературний конкурс «Білий Птах»</a></li>
+                <li><a href="./projects/#mandrivka-inperson">Українська мова для британців (In-Person)</a></li>
+                <li><a href="./projects/#mandrivka-short">3-денний курс «Мандрівка»</a></li>
+                <li><a href="./projects/#uccd">Кіноклуб UCCD</a></li>
+                <li><a href="./projects/#it-seniors">ІТ-школа для літніх людей</a></li>
+                <li><a href="./projects/#digital-art-kids">Цифрове мистецтво для дітей 8-14 років</a></li>
+                <li><a href="./projects/#children-of-heroes">Програма «Діти Українських Героїв»</a></li>
+                <li><a href="./projects/#octopus-studio">Дитяча студія «Octopus»</a></li>
+                <li><a href="./projects/#fitness-dance">Fitness Dance для молоді</a></li>
+                <li><a href="./projects/#art-workshops">Майстер-класи з мистецтва</a></li>
+                <li><a href="./projects/#festivals-fairs">Фестивалі, виставки і ярмарки</a></li>
+                <li><a href="./projects/#concerts">Концерти професійних виконавців</a></li>
+                <li><a href="./projects/#seniors-rhythmic">Fitness Rhythmic для літніх людей</a></li>
+                <li><a href="./projects/#legal-support">Волонтерська юридична допомога</a></li>
+                <li><a href="./projects/#charity-aid">Благодійна допомога Україні та дітям</a></li>
+    </ul>
+  </div>
+</div>
+
+          <div class="nav-mega__panel" data-mega-panel="events" hidden>
+  <div class="nav-mega__layout">
+    <div class="nav-mega__intro">
+      <a class="nav-mega__title" href="./events/">Події</a>
+      <p class="nav-mega__summary">Зустрічі, концерти, мовні курси та події громади в локаціях Кембриджа.</p>
+      <a class="nav-mega__all" href="./events/">Уся афіша подій</a>
+    </div>
+    <ul class="nav-mega__topics">
+      <li><a href="./events/#venues">Про локації у Кембриджі</a></li>
+                <li><a href="./events/#upcoming">Майбутні події та регулярні зустрічі</a></li>
+                <li><a href="./events/#literature-historical-coffeehouse-jan-2027">Історично-літературна кав&#39;ярня</a></li>
+                <li><a href="./events/#mandrivka-ukrainian-for-britons-2027">Курс «Мандрівка» для британців</a></li>
+                <li><a href="./events/#white-bird-2027-launch">Читання «Білий Птах» 2027</a></li>
+                <li><a href="./events/#cambridge-charity-concert-spring-2027">Благодійний концерт камерної музики</a></li>
+                <li><a href="./events/#archive">Архів минулих подій</a></li>
+    </ul>
+  </div>
+</div>
+
+          <div class="nav-mega__panel" data-mega-panel="volunteer" hidden>
+  <div class="nav-mega__layout">
+    <div class="nav-mega__intro">
+      <a class="nav-mega__title" href="./volunteer/">Волонтерство</a>
+      <p class="nav-mega__summary">Гнучкі ролі від 2 годин на місяць, 5 кроків старту та простір для митців.</p>
+      <a class="nav-mega__all" href="./volunteer/">Про волонтерство</a>
+    </div>
+    <ul class="nav-mega__topics">
+      <li><a href="./volunteer/#roles">Шість гнучких ролей</a></li>
+                <li><a href="./volunteer/#onboarding">Маршрут у 5 кроків</a></li>
+                <li><a href="./volunteer/#support">Як ми підтримуємо волонтерів</a></li>
+                <li><a href="./volunteer/#faq">Часті питання</a></li>
+    </ul>
+  </div>
+</div>
+
+          <div class="nav-mega__panel" data-mega-panel="digest" hidden>
+  <div class="nav-mega__layout">
+    <div class="nav-mega__intro">
+      <a class="nav-mega__title" href="./digest/">Дайджест</a>
+      <p class="nav-mega__summary">Бюлетень громади Кембриджшира, рубрики видання та архів «Білий Птах».</p>
+      <a class="nav-mega__all" href="./digest/">Читати Дайджест громади</a>
+    </div>
+    <ul class="nav-mega__topics">
+      <li><a href="./digest/#welcome">Про Дайджест громади</a></li>
+                <li><a href="./digest/#rubrics">Основні рубрики випуску</a></li>
+                <li><a href="./digest/#contribute">Надіслати допис або долучитися</a></li>
+                <li><a href="./white-bird/">Архів конкурсу «Білий Птах»</a></li>
+                <li><a href="./white-bird/#archive">Бібліотека 2026 та альманах</a></li>
+    </ul>
+  </div>
+</div>
+
+          <div class="nav-mega__panel" data-mega-panel="contact" hidden>
+  <div class="nav-mega__layout">
+    <div class="nav-mega__intro">
+      <a class="nav-mega__title" href="./contact/">Контакти</a>
+      <p class="nav-mega__summary">Зв&#39;яжіться з командою в Кембриджі щодо підтримки, членства чи партнерства.</p>
+      <a class="nav-mega__all" href="./contact/">Контакти і підтримка</a>
+    </div>
+    <ul class="nav-mega__topics">
+      <li><a href="./contact/#direct">Прямі контакти</a></li>
+                <li><a href="./contact/#message-form">Написати повідомлення</a></li>
+                <li><a href="./donate/#membership">Стати учасником Центру</a></li>
+                <li><a href="./donate/#funds">Донати і 3 благодійні фонди</a></li>
+                <li><a href="./governance/">Управління і документи</a></li>
+    </ul>
+  </div>
+</div>
+
+        </div>
       </div>
     </div>
 
@@ -80,25 +221,26 @@
           <nav class="mobile-nav" aria-label="Мобільна навігація">
             <a href="./" aria-current="page">Головна</a>
             <a href="./about/">Про нас</a>
-          <a href="./programmes/">Напрямки</a>
-          <a href="./projects/">Проєкти</a>
-          <a href="./events/">Події</a>
-          <a href="./volunteer/">Волонтерство</a>
-          <a href="./digest/">Дайджест</a>
-          <a href="./contact/">Контакти</a>
+                <a href="./programmes/">Напрямки</a>
+                <a href="./projects/">Проєкти</a>
+                <a href="./events/">Події</a>
+                <a href="./volunteer/">Волонтерство</a>
+                <a href="./digest/">Дайджест</a>
+                <a href="./contact/">Контакти</a>
             <a href="./white-bird/">Конкурс «Білий Птах»</a>
           </nav>
           <div class="mobile-drawer__footer">
             <a class="btn btn--crimson" href="./donate/">Підтримати</a>
-            <p class="mobile-drawer__meta">Благодійна організація (у процесі реєстрації) | Кембридж, UK</p>
           </div>
         </div>
       </div>
     </div>
   </header>
 
+  <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
   <main id="main-content">
-<section class="hero">
+<section class="hero band--white">
   <div class="container">
     <div class="hero__split">
       <div class="hero__copy">
@@ -135,32 +277,31 @@
   </div>
 </section>
 
-<section class="band band--white">
+<section class="band band--dark">
   <div class="container">
     <div class="band-head">
       <div class="band-head__copy">
-        <div class="eyebrow">Чотири прості маршрути</div>
         <h2>Чим ми можемо бути корисні саме вам?</h2>
         <p class="band-head__lead">Якщо ви відновлюєте життя в Кембриджширі, шукаєте культурні події, хочете стати волонтером або підтримати дітей в Україні, оберіть свій маршрут.</p>
       </div>
     </div>
     <div class="pathways-grid">
-      <article class="pathway-col pathway-col--crimson">
+      <article class="pathway-col">
   <h3>Події та зустрічі</h3>
   <p>Щомісячна Історично-літературна кав&#39;ярня, курси української мови, концерти й ярмарки у Кембриджі.</p>
   <a class="inline-link" href="./events/">Переглянути події</a>
 </article>
-<article class="pathway-col pathway-col--ink">
+<article class="pathway-col">
   <h3>Стати учасником</h3>
   <p>Долучайтеся до спільноти Ukrainian HAM, отримуйте пріоритетні анонси та беріть участь у розвитку програм.</p>
   <a class="inline-link" href="./donate/#membership">Про членство</a>
 </article>
-<article class="pathway-col pathway-col--cobalt">
+<article class="pathway-col">
   <h3>Волонтерство і досвід</h3>
   <p>Від 2 годин на місяць: допомога на подіях, супровід літніх людей, воркшопи, переклад або Дайджест громади.</p>
   <a class="inline-link" href="./volunteer/">Ролі волонтерів</a>
 </article>
-<article class="pathway-col pathway-col--crimson">
+<article class="pathway-col">
   <h3>Донати і допомога</h3>
   <p>Підтримка програм у Кембриджі або адресна допомога важкохворим дітям і сиротам у «Місті Добра».</p>
   <a class="inline-link" href="./donate/#funds">Способи підтримки</a>
@@ -170,23 +311,21 @@
   </div>
 </section>
 
-<section class="band band--paper">
+<section class="band band--white">
   <div class="container">
     <div class="band-head">
       <div class="band-head__copy">
-        <div class="eyebrow">Наша робота в Кембриджширі</div>
         <h2>6 основних напрямків діяльності</h2>
         <p class="band-head__lead">Кожен напрямок поєднує практичну інтеграцію та добробут із живою українською спадщиною, мистецтвом, музикою й розвитком громади.</p>
       </div>
       <a class="btn btn--outline btn--sm" href="./programmes/">Читати детально про всі 6 напрямків</a>
     </div>
-    <div class="mosaic-top">
+    <div class="grid-3">
       <article class="editorial-card">
   <div class="editorial-card__media">
     <img src="../assets/images/act-integration.jpg" alt="Тепла світла зустріч за дерев&#39;яним столом із чаєм, печивом і блокнотами у громадській залі Кембриджа" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="editorial-card__index">01</span>
     <h3>Інтеграція і соціалізація</h3>
     <p>Підтримка українських родин, жінок із дітьми, молоді та літніх людей у подоланні соціальної ізоляції та активному житті в Кембриджі.</p>
     <div class="editorial-card__footer">
@@ -199,7 +338,6 @@
     <img src="../assets/images/act-volunteers-hall.jpg" alt="Волонтери впорядковують коробки з гуманітарною допомогою, ковдри і пакунки у світлій церковній залі Кембриджа" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="editorial-card__index">02</span>
     <h3>Розвиток громади і волонтерство</h3>
     <p>Громадські ініціативи, партнерство з церквами, школами та публічними просторами Кембриджа, волонтерство і громадська комора.</p>
     <div class="editorial-card__footer">
@@ -207,15 +345,11 @@
     </div>
   </div>
 </article>
-
-    </div>
-    <div class="mosaic-bottom">
-      <article class="editorial-card">
+<article class="editorial-card">
   <div class="editorial-card__media">
     <img src="../assets/images/heritage-rushnyk.jpg" alt="Вишитий червоно-чорний український рушник із жовтими паперовими соняшниками" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="editorial-card__index">03</span>
     <h3>Культурна спадщина, мистецтво і музика</h3>
     <p>Концерти української та світової музики, художні виставки, традиційні ремесла, фестивалі та підтримка митців.</p>
     <div class="editorial-card__footer">
@@ -228,7 +362,6 @@
     <img src="../assets/images/proj-mandrivka-inperson.jpg" alt="Світлий навчальний стіл у Кембриджі з блокнотами, олівцями, чаєм і синьо-жовтою тканою закладкою" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="editorial-card__index">04</span>
     <h3>Мова та культура</h3>
     <p>Курси української для британців «Мандрівка», Історично-літературна кав&#39;ярня, кіноклуб UCCD та літературний конкурс «Білий Птах».</p>
     <div class="editorial-card__footer">
@@ -241,7 +374,6 @@
     <img src="../assets/images/act-festivals-women.jpg" alt="Сонячний українсько-британський фестиваль і сімейний ярмарок у парку Кембриджа з вишитими рушниками та соняшниками" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="editorial-card__index">05</span>
     <h3>Святкування національних свят, проведення фестивалів. Підтримка жінок і дітей</h3>
     <p>Сімейні майстерні, курс цифрового мистецтва 7-14 років, допомога «Місту Добра» у Чернівцях та програма «Діти Українських Героїв».</p>
     <div class="editorial-card__footer">
@@ -254,7 +386,6 @@
     <img src="../assets/images/act-seniors-it.jpg" alt="Люди старшого віку опановують ноутбуки та планшети за світлим дерев&#39;яним столом у бібліотеці Кембриджа" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="editorial-card__index">06</span>
     <h3>Люди старшого віку та їхня інтеграція</h3>
     <p>Подолання самотності, ІТ-школа для людей старшого віку, творчі майстерні, концерти вдячності та міжпоколінне спілкування.</p>
     <div class="editorial-card__footer">
@@ -271,7 +402,6 @@
   <div class="container">
     <div class="band-head">
       <div class="band-head__copy">
-        <div class="eyebrow eyebrow--ochre">Портфоліо 2022 - 2026</div>
         <h2>Реальний досвід: 16 проєктів із 2022 року</h2>
         <p class="band-head__lead">Від перших в Англії очних курсів української мови для британців до ІТ-школи для літніх людей та благодійної допомоги дітям в Україні.</p>
       </div>
@@ -283,7 +413,6 @@
     <img src="../assets/images/proj-coffeehouse.jpg" alt="Затишний стіл Історично-літературної кав&#39;ярні з українськими книжками, кавою та блокнотами у Кембриджі" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="status-badge status-badge--restored"><span class="status-badge__dot" aria-hidden="true"></span>Відновлено після паузи</span>
     <div class="editorial-card__meta">Щомісяця з 2023 року</div>
     <h3>Історично-літературна кав&#39;ярня</h3>
     <p>Щомісячні літературні та історичні зустрічі, присвячені українській літературі, історії й живому діалогу громади в Кембриджі.</p>
@@ -294,7 +423,6 @@
     <img src="../assets/images/proj-children-heroes.jpg" alt="Тепла культурна зустріч та екскурсія для учасників програми «Діти Українських Героїв»" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="status-badge status-badge--growing"><span class="status-badge__dot" aria-hidden="true"></span>Набуває розвитку</span>
     <div class="editorial-card__meta">2024 рік - дотепер</div>
     <h3>Програма «Діти Українських Героїв»</h3>
     <p>Співпраця з лондонською волонтерською групою: культурна програма в Кембриджі та Віндзорі для дітей, які втратили батьків на війні.</p>
@@ -305,7 +433,6 @@
     <img src="../assets/images/proj-concerts.jpg" alt="Камерні музичні інструменти та ноти в історичній концертній залі Кембриджа" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="status-badge status-badge--growing"><span class="status-badge__dot" aria-hidden="true"></span>Набуває розвитку</span>
     <div class="editorial-card__meta">Листопад 2022 року - дотепер</div>
     <h3>Концерти професійних виконавців у Кембриджі</h3>
     <p>Класичні та сучасні концерти за участі професійних музикантів і міжнаціональної спільноти Кембриджа.</p>
@@ -316,7 +443,6 @@
     <img src="../assets/images/proj-charity-aid.jpg" alt="Гуманітарні пакунки та благодійна допомога для дітей і родин у «Місті Добра» в Чернівцях" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="status-badge status-badge--growing"><span class="status-badge__dot" aria-hidden="true"></span>Набуває розвитку</span>
     <div class="editorial-card__meta">2022 рік - дотепер</div>
     <h3>Благодійність: волонтерська допомога Україні, дітям і сім&#39;ям</h3>
     <p>Постійні збори та гуманітарна солідарність на підтримку «Міста Добра» (Чернівці), паліативних дітей, евакуйованих сиріт і родин.</p>
@@ -331,7 +457,6 @@
   <div class="container">
     <div class="band-head">
       <div class="band-head__copy">
-        <div class="eyebrow">Голоси громади</div>
         <h2>Видання та літературна спадщина</h2>
         <p class="band-head__lead">Дві громадські культурні ініціативи, що зберігають живі українські голоси в Кембриджширі та Великій Британії.</p>
       </div>
@@ -342,7 +467,6 @@
     <img src="../assets/images/digest-infoham.jpg" alt="Ранковий стіл біля вікна з планшетом, окулярами для читання, теплим чаєм і свіжим соняшником" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="status-badge status-badge--restored"><span class="status-badge__dot" aria-hidden="true"></span>Цифрове видання</span>
     <h3>Дайджест громади HAM</h3>
     <p>Доступне цифрове видання для українців Кембриджа і Кембриджшира з особливою увагою до людей старшого віку, порадами лікарів та юристів і живими історіями громади.</p>
     <div class="editorial-card__footer">
@@ -355,48 +479,11 @@
     <img src="../assets/images/proj-white-bird.jpg" alt="Відкритий блокнот із перовою ручкою, білим паперовим птахом оригамі та вишитою стрічкою на льоні" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="status-badge status-badge--growing"><span class="status-badge__dot" aria-hidden="true"></span>Літературний конкурс</span>
     <h3>Архів конкурсу «Білий Птах»</h3>
     <p>Конкурс україномовних творів, започаткований у січні 2026 року в межах Літературної кав&#39;ярні: формуємо бібліотеку творів і перший україномовний альманах у Британії.</p>
     <div class="editorial-card__footer">
       <a class="inline-link" href="./white-bird/">Відкрити «Білий Птах»</a>
     </div>
-  </div>
-</article>
-
-    </div>
-  </div>
-</section>
-
-<section class="band band--paper">
-  <div class="container">
-    <div class="band-head">
-      <div class="band-head__copy">
-        <div class="eyebrow">Підтримайте нашу спільноту</div>
-        <h2>Долучайтеся до Ukrainian HAM</h2>
-        <p class="band-head__lead">Кожне покоління має значення. Кожен талант цінний. Підтримайте програми громади в Кембриджі та благодійну опіку над дітьми в Україні.</p>
-      </div>
-    </div>
-    <div class="grid-3">
-      <article class="accent-panel accent-panel--crimson">
-  <h3>Підтримати Центр і 3 фонди</h3>
-  <p>Фінансування діяльності Ukrainian HAM у Кембриджі, паліативних дітей («Метеликів») і немовлят у «Місті Добра» та сиріт з Одеси й Миколаєва.</p>
-  <div class="editorial-card__footer">
-    <a class="inline-link" href="./donate/#funds">Донати і фонди</a>
-  </div>
-</article>
-<article class="accent-panel accent-panel--cobalt">
-  <h3>Волонтерство і простір для митців</h3>
-  <p>Діліться навичками між поколіннями, отримуйте британські рекомендаційні листи або пропонуйте концерт, виставку чи літературний вечір.</p>
-  <div class="editorial-card__footer">
-    <a class="inline-link" href="./volunteer/">Стати волонтером</a>
-  </div>
-</article>
-<article class="accent-panel accent-panel--ink">
-  <h3>Членство і партнери Кембриджа</h3>
-  <p>Ставайте учасником Ukrainian HAM або долучайтеся як школа, церква, культурна локація чи відповідальний локальний бізнес.</p>
-  <div class="editorial-card__footer">
-    <a class="inline-link" href="./donate/#membership">Членство і партнерство</a>
   </div>
 </article>
 
@@ -411,7 +498,7 @@
       <div class="footer-grid">
         <div>
           <div class="footer-brand">
-            <img class="footer-logo" src="../assets/images/ham-logo.jpg" alt="Офіційна кругла емблема Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM)" width="68" height="68" loading="lazy">
+            <img class="footer-logo" src="../assets/images/ham-logo.jpg" alt="Офіційна кругла емблема Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM)" width="56" height="56" loading="lazy">
             <div>
               <h2>Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM)</h2>
               <p>Благодійна організація (у процесі реєстрації)</p>
@@ -490,7 +577,7 @@
 
   <aside class="consent-banner" id="consent-banner" role="dialog" aria-labelledby="consent-title" hidden>
     <div class="consent-banner__title" id="consent-title">Приватність і cookies (UK GDPR)</div>
-    <p class="consent-banner__text">Ми використовуємо базове сховище браузера лише для збереження вибору мови (EN/UK) та налаштувань cookies. Додаткова аналітика вимкнена, доки ви не надасте згоду.</p>
+    <p class="consent-banner__text">Ми використовуємо базове сховище браузера лише для збереження вибору мови (EN/UA) та налаштувань cookies. Додаткова аналітика вимкнена, доки ви не надасте згоду.</p>
     <div class="consent-banner__actions">
       <button type="button" class="btn btn--ink btn--sm" data-consent="essential">Тільки необхідні</button>
       <button type="button" class="btn btn--outline btn--sm" data-consent="all">Прийняти аналітику</button>

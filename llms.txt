@@ -15,7 +15,7 @@
 - Membership & 3 Charity Donation Funds: https://gorodetskyy.github.io/ukrhamcentre-v2/en/donate/
 - Contact & Support: https://gorodetskyy.github.io/ukrhamcentre-v2/en/contact/
 
-## Ukrainian Mirror (uk)
+## Ukrainian Mirror (uk / UA)
 - Full Ukrainian mirror available at https://gorodetskyy.github.io/ukrhamcentre-v2/uk/ with 1-to-1 route parity.
 
 ## Contact

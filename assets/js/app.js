@@ -1,7 +1,7 @@
 /* ==========================================================================
    Ukrainian HAM (Cambridge, UK) - Core Interactive Module
-   EN / UK Sliding-Thumb Switcher, Interruptible Mobile Drawer,
-   UTM Attribution Capture, and Accessible UK GDPR Contact Form
+   EN / UA Sliding-Thumb Switcher, Hover Mega-Menu with Background Blur,
+   Interruptible Mobile Drawer, UTM Capture & Accessible UK GDPR Form
    ========================================================================== */
 
 (function () {
@@ -14,7 +14,6 @@
     var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var switchers = document.querySelectorAll('[data-lang-switch]');
 
-    // Ensure bfcache restores do not stay faded out
     window.addEventListener('pageshow', function () {
       document.documentElement.classList.remove('is-switching-lang');
     });
@@ -52,6 +51,160 @@
     });
   }
 
+  function initHeaderMegaMenu() {
+    var header = document.querySelector('[data-site-header]');
+    var mega = document.getElementById('nav-mega');
+    var backdrop = document.getElementById('nav-backdrop');
+    if (!header || !mega || !backdrop) return;
+
+    var triggers = header.querySelectorAll('[data-mega-trigger]');
+    var panels = mega.querySelectorAll('[data-mega-panel]');
+    if (!triggers.length || !panels.length) return;
+
+    var desktopMq = window.matchMedia ? window.matchMedia('(min-width: 1120px)') : null;
+    var activeKey = null;
+    var closeTimer = null;
+    var hidePanelTimer = null;
+
+    function isDesktop() {
+      return !desktopMq || desktopMq.matches;
+    }
+
+    function cancelTimers() {
+      if (closeTimer) {
+        window.clearTimeout(closeTimer);
+        closeTimer = null;
+      }
+      if (hidePanelTimer) {
+        window.clearTimeout(hidePanelTimer);
+        hidePanelTimer = null;
+      }
+    }
+
+    function openMenu(key) {
+      if (!isDesktop() || !key) return;
+      cancelTimers();
+      activeKey = key;
+
+      panels.forEach(function (panel) {
+        panel.hidden = panel.getAttribute('data-mega-panel') !== key;
+      });
+
+      triggers.forEach(function (trigger) {
+        var match = trigger.getAttribute('data-mega-trigger') === key;
+        trigger.setAttribute('aria-expanded', match ? 'true' : 'false');
+      });
+
+      header.classList.add('is-mega-open');
+      mega.setAttribute('aria-hidden', 'false');
+      document.documentElement.classList.add('is-nav-blurred');
+    }
+
+    function performClose() {
+      cancelTimers();
+      activeKey = null;
+      header.classList.remove('is-mega-open');
+      mega.setAttribute('aria-hidden', 'true');
+      document.documentElement.classList.remove('is-nav-blurred');
+
+      triggers.forEach(function (trigger) {
+        trigger.setAttribute('aria-expanded', 'false');
+      });
+
+      hidePanelTimer = window.setTimeout(function () {
+        if (!activeKey) {
+          panels.forEach(function (panel) {
+            panel.hidden = true;
+          });
+        }
+      }, 190);
+    }
+
+    function scheduleClose(immediate) {
+      if (closeTimer) {
+        window.clearTimeout(closeTimer);
+        closeTimer = null;
+      }
+      if (immediate) {
+        performClose();
+      } else {
+        closeTimer = window.setTimeout(performClose, 110);
+      }
+    }
+
+    triggers.forEach(function (trigger) {
+      var key = trigger.getAttribute('data-mega-trigger');
+      trigger.addEventListener('mouseenter', function () {
+        openMenu(key);
+      });
+      trigger.addEventListener('focus', function () {
+        openMenu(key);
+      });
+    });
+
+    mega.addEventListener('mouseenter', function () {
+      if (closeTimer) {
+        window.clearTimeout(closeTimer);
+        closeTimer = null;
+      }
+    });
+
+    header.addEventListener('mouseleave', function () {
+      if (activeKey) {
+        scheduleClose(false);
+      }
+    });
+
+    header.addEventListener('focusout', function () {
+      window.setTimeout(function () {
+        if (activeKey && !header.contains(document.activeElement)) {
+          scheduleClose(true);
+        }
+      }, 0);
+    });
+
+    backdrop.addEventListener('mouseenter', function () {
+      if (activeKey) {
+        scheduleClose(false);
+      }
+    });
+
+    backdrop.addEventListener('click', function () {
+      if (activeKey) {
+        scheduleClose(true);
+      }
+    });
+
+    mega.querySelectorAll('a').forEach(function (anchor) {
+      anchor.addEventListener('click', function () {
+        scheduleClose(true);
+      });
+    });
+
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && activeKey) {
+        scheduleClose(true);
+      }
+    });
+
+    window.addEventListener('pageshow', function () {
+      scheduleClose(true);
+    });
+
+    if (desktopMq) {
+      var onBpChange = function (e) {
+        if (!e.matches && activeKey) {
+          scheduleClose(true);
+        }
+      };
+      if (desktopMq.addEventListener) {
+        desktopMq.addEventListener('change', onBpChange);
+      } else if (desktopMq.addListener) {
+        desktopMq.addListener(onBpChange);
+      }
+    }
+  }
+
   function initMobileMenu() {
     var toggle = document.querySelector('[data-menu-toggle]');
     var drawer = document.getElementById('mobile-drawer');
@@ -76,14 +229,12 @@
       setOpen(!isOpen, false);
     });
 
-    // Close drawer when selecting a mobile navigation link
     drawer.querySelectorAll('a').forEach(function (anchor) {
       anchor.addEventListener('click', function () {
         setOpen(false, false);
       });
     });
 
-    // Close on outside click
     document.addEventListener('click', function (ev) {
       if (!drawer.classList.contains('is-open')) return;
       if (!drawer.contains(ev.target) && !toggle.contains(ev.target)) {
@@ -91,14 +242,12 @@
       }
     });
 
-    // Close on Escape and return focus to toggle button
     document.addEventListener('keydown', function (ev) {
       if (ev.key === 'Escape' && drawer.classList.contains('is-open')) {
         setOpen(false, true);
       }
     });
 
-    // Close cleanly if viewport widens to desktop navigation
     if (window.matchMedia) {
       var desktopMq = window.matchMedia('(min-width: 1120px)');
       var onDesktopChange = function (e) {
@@ -186,7 +335,6 @@
         ev.preventDefault();
         var lang = document.documentElement.lang.indexOf('uk') === 0 ? 'uk' : 'en';
 
-        // Silent honeypot check
         var hp = form.querySelector('input[name="website_url"]');
         if (hp && hp.value.trim() !== '') {
           return;
@@ -245,6 +393,7 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     initLanguageSwitcher();
+    initHeaderMegaMenu();
     initMobileMenu();
     captureUtmAttribution();
     initForms();

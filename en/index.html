@@ -37,40 +37,181 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-link" href="./">
-        <img class="brand-logo" src="../assets/images/ham-logo.jpg" alt="Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM) official circular emblem" width="44" height="44">
-        <span class="brand-text">
+  <header class="site-header" data-site-header>
+    <div class="header-bar">
+      <div class="container header-inner">
+        <a class="brand-link" href="./">
+          <img class="brand-logo" src="../assets/images/ham-logo.jpg" alt="Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM) official circular emblem" width="40" height="40">
           <span class="brand-name">Ukrainian HAM</span>
-          <span class="brand-sub">Heritage, Art &amp; Music Centre</span>
-        </span>
-      </a>
-
-      <nav class="desktop-nav" aria-label="Primary navigation">
-        <a href="./about/">About</a>
-          <a href="./programmes/">Our Work</a>
-          <a href="./projects/">Projects</a>
-          <a href="./events/">Events</a>
-          <a href="./volunteer/">Volunteer</a>
-          <a href="./digest/">Community Digest</a>
-          <a href="./contact/">Contact</a>
-      </nav>
-
-      <div class="header-actions">
-        <a class="lang-toggle" href="../uk/" data-lang-switch="uk" data-active-lang="en" aria-label="Switch language to Ukrainian (Перемкнути на українську)">
-          <span class="lang-thumb" aria-hidden="true"></span>
-          <span class="lang-opt lang-opt--en" aria-current="true">EN</span>
-          <span class="lang-opt lang-opt--uk">UK</span>
         </a>
-        <a class="btn btn--crimson btn--sm header-cta" href="./donate/">Support Us</a>
-        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
-          <span class="menu-icon" aria-hidden="true">
-            <span></span>
-            <span></span>
-            <span></span>
-          </span>
-        </button>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="./about/" data-mega-trigger="about" aria-haspopup="true" aria-expanded="false">About</a>
+            <a href="./programmes/" data-mega-trigger="programmes" aria-haspopup="true" aria-expanded="false">Our Work</a>
+            <a href="./projects/" data-mega-trigger="projects" aria-haspopup="true" aria-expanded="false">Projects</a>
+            <a href="./events/" data-mega-trigger="events" aria-haspopup="true" aria-expanded="false">Events</a>
+            <a href="./volunteer/" data-mega-trigger="volunteer" aria-haspopup="true" aria-expanded="false">Volunteer</a>
+            <a href="./digest/" data-mega-trigger="digest" aria-haspopup="true" aria-expanded="false">Community Digest</a>
+            <a href="./contact/" data-mega-trigger="contact" aria-haspopup="true" aria-expanded="false">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="lang-toggle" href="../uk/" data-lang-switch="uk" data-active-lang="en" aria-label="Switch language to Ukrainian (Перемкнути на українську)">
+            <span class="lang-thumb" aria-hidden="true"></span>
+            <span class="lang-opt lang-opt--en" aria-current="true">EN</span>
+            <span class="lang-opt lang-opt--uk">UA</span>
+          </a>
+          <a class="btn btn--crimson btn--sm header-cta" href="./donate/">Support Us</a>
+          <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+            <span class="menu-icon" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-mega" id="nav-mega" aria-hidden="true">
+      <div class="nav-mega__clip">
+        <div class="container nav-mega__inner">
+          <div class="nav-mega__panel" data-mega-panel="about" hidden>
+  <div class="nav-mega__layout">
+    <div class="nav-mega__intro">
+      <a class="nav-mega__title" href="./about/">About</a>
+      <p class="nav-mega__summary">Our story, charitable mission, evidence base, and UK governance.</p>
+      <a class="nav-mega__all" href="./about/">All about Ukrainian HAM</a>
+    </div>
+    <ul class="nav-mega__topics">
+      <li><a href="./about/#who-we-are">Who We Are</a></li>
+                <li><a href="./about/#mission">Mission &amp; Vision</a></li>
+                <li><a href="./about/#who-benefits">Who Benefits</a></li>
+                <li><a href="./about/#evidence">Creative Health Evidence</a></li>
+                <li><a href="./about/#community">Our Cambridge Community</a></li>
+                <li><a href="./governance/">Governance &amp; Constitution</a></li>
+                <li><a href="./governance/#objects">Charitable Objects</a></li>
+                <li><a href="./governance/#policies">Public Benefit &amp; Policies</a></li>
+    </ul>
+  </div>
+</div>
+
+          <div class="nav-mega__panel" data-mega-panel="programmes" hidden>
+  <div class="nav-mega__layout">
+    <div class="nav-mega__intro">
+      <a class="nav-mega__title" href="./programmes/">Our Work</a>
+      <p class="nav-mega__summary">Six core pillars connecting community support with living Ukrainian culture.</p>
+      <a class="nav-mega__all" href="./programmes/">All 6 core activities</a>
+    </div>
+    <ul class="nav-mega__topics">
+      <li><a href="./programmes/#integration">Integration &amp; Socialisation</a></li>
+                <li><a href="./programmes/#community-development">Community Development &amp; Volunteering</a></li>
+                <li><a href="./programmes/#heritage-art-music">Cultural Heritage, Art &amp; Music</a></li>
+                <li><a href="./programmes/#language-culture">Language &amp; Culture</a></li>
+                <li><a href="./programmes/#women-children-festivals">Festivals, Women &amp; Children</a></li>
+                <li><a href="./programmes/#older-people">Older People &amp; Integration</a></li>
+    </ul>
+  </div>
+</div>
+
+          <div class="nav-mega__panel" data-mega-panel="projects" hidden>
+  <div class="nav-mega__layout">
+    <div class="nav-mega__intro">
+      <a class="nav-mega__title" href="./projects/">Projects</a>
+      <p class="nav-mega__summary">Sixteen real initiatives delivered across Cambridge since November 2022.</p>
+      <a class="nav-mega__all" href="./projects/">Explore all 16 projects</a>
+    </div>
+    <ul class="nav-mega__topics nav-mega__topics--cols-3">
+      <li><a href="./projects/#coffeehouse">Historical &amp; Literary CoffeeHouse</a></li>
+                <li><a href="./projects/#white-bird">White Bird Literary Competition</a></li>
+                <li><a href="./projects/#mandrivka-inperson">Mandrivka Language Course (In-Person)</a></li>
+                <li><a href="./projects/#mandrivka-short">Mandrivka 3-Day Intensive</a></li>
+                <li><a href="./projects/#uccd">Ukrainian Cinema Club (UCCD)</a></li>
+                <li><a href="./projects/#it-seniors">IT School for Seniors</a></li>
+                <li><a href="./projects/#digital-art-kids">Digital Art &amp; Animation (Ages 8-14)</a></li>
+                <li><a href="./projects/#children-of-heroes">Children of Ukrainian Heroes</a></li>
+                <li><a href="./projects/#octopus-studio">Octopus Creative Studio</a></li>
+                <li><a href="./projects/#fitness-dance">Youth Fitness Dance</a></li>
+                <li><a href="./projects/#art-workshops">Fine &amp; Contemporary Art Workshops</a></li>
+                <li><a href="./projects/#festivals-fairs">Festivals, Exhibitions &amp; Fairs</a></li>
+                <li><a href="./projects/#concerts">Professional Concerts in Cambridge</a></li>
+                <li><a href="./projects/#seniors-rhythmic">Seniors Fitness Rhythmic</a></li>
+                <li><a href="./projects/#legal-support">Volunteer Legal Advisory</a></li>
+                <li><a href="./projects/#charity-aid">Charity &amp; Volunteer Aid for Ukraine</a></li>
+    </ul>
+  </div>
+</div>
+
+          <div class="nav-mega__panel" data-mega-panel="events" hidden>
+  <div class="nav-mega__layout">
+    <div class="nav-mega__intro">
+      <a class="nav-mega__title" href="./events/">Events</a>
+      <p class="nav-mega__summary">Gatherings, concerts, courses, and milestones across Cambridge venues.</p>
+      <a class="nav-mega__all" href="./events/">View full calendar</a>
+    </div>
+    <ul class="nav-mega__topics">
+      <li><a href="./events/#venues">About Cambridge Venues</a></li>
+                <li><a href="./events/#upcoming">Upcoming Events &amp; Gatherings</a></li>
+                <li><a href="./events/#literature-historical-coffeehouse-jan-2027">Literature &amp; Historical CoffeeHouse</a></li>
+                <li><a href="./events/#mandrivka-ukrainian-for-britons-2027">Mandrivka Ukrainian Course</a></li>
+                <li><a href="./events/#white-bird-2027-launch">White Bird 2027 Readings</a></li>
+                <li><a href="./events/#cambridge-charity-concert-spring-2027">Chamber Music Charity Concert</a></li>
+                <li><a href="./events/#archive">Past Milestones Archive</a></li>
+    </ul>
+  </div>
+</div>
+
+          <div class="nav-mega__panel" data-mega-panel="volunteer" hidden>
+  <div class="nav-mega__layout">
+    <div class="nav-mega__intro">
+      <a class="nav-mega__title" href="./volunteer/">Volunteer</a>
+      <p class="nav-mega__summary">Flexible roles from 2 hours a month, onboarding, and artist proposals.</p>
+      <a class="nav-mega__all" href="./volunteer/">Volunteer overview</a>
+    </div>
+    <ul class="nav-mega__topics">
+      <li><a href="./volunteer/#roles">Six Flexible Volunteer Roles</a></li>
+                <li><a href="./volunteer/#onboarding">5-Step Onboarding Journey</a></li>
+                <li><a href="./volunteer/#support">How We Support Volunteers</a></li>
+                <li><a href="./volunteer/#faq">Volunteering Questions</a></li>
+    </ul>
+  </div>
+</div>
+
+          <div class="nav-mega__panel" data-mega-panel="digest" hidden>
+  <div class="nav-mega__layout">
+    <div class="nav-mega__intro">
+      <a class="nav-mega__title" href="./digest/">Community Digest</a>
+      <p class="nav-mega__summary">Community bulletin, editorial rubrics, and the White Bird archive.</p>
+      <a class="nav-mega__all" href="./digest/">Read Community Digest</a>
+    </div>
+    <ul class="nav-mega__topics">
+      <li><a href="./digest/#welcome">About the Community Digest</a></li>
+                <li><a href="./digest/#rubrics">Inside Each Issue (6 Rubrics)</a></li>
+                <li><a href="./digest/#contribute">Write or Contribute</a></li>
+                <li><a href="./white-bird/">White Bird Literary Archive</a></li>
+                <li><a href="./white-bird/#archive">2026 Archive &amp; UK Almanac</a></li>
+    </ul>
+  </div>
+</div>
+
+          <div class="nav-mega__panel" data-mega-panel="contact" hidden>
+  <div class="nav-mega__layout">
+    <div class="nav-mega__intro">
+      <a class="nav-mega__title" href="./contact/">Contact</a>
+      <p class="nav-mega__summary">Reach our Cambridge team for support, membership, donations, or partnerships.</p>
+      <a class="nav-mega__all" href="./contact/">Contact &amp; support</a>
+    </div>
+    <ul class="nav-mega__topics">
+      <li><a href="./contact/#direct">Direct Contact Details</a></li>
+                <li><a href="./contact/#message-form">Send a Message</a></li>
+                <li><a href="./donate/#membership">Become a Member</a></li>
+                <li><a href="./donate/#funds">Donate &amp; 3 Charity Funds</a></li>
+                <li><a href="./governance/">Governance &amp; Documents</a></li>
+    </ul>
+  </div>
+</div>
+
+        </div>
       </div>
     </div>
 
@@ -80,25 +221,26 @@
           <nav class="mobile-nav" aria-label="Mobile navigation">
             <a href="./" aria-current="page">Home</a>
             <a href="./about/">About</a>
-          <a href="./programmes/">Our Work</a>
-          <a href="./projects/">Projects</a>
-          <a href="./events/">Events</a>
-          <a href="./volunteer/">Volunteer</a>
-          <a href="./digest/">Community Digest</a>
-          <a href="./contact/">Contact</a>
+                <a href="./programmes/">Our Work</a>
+                <a href="./projects/">Projects</a>
+                <a href="./events/">Events</a>
+                <a href="./volunteer/">Volunteer</a>
+                <a href="./digest/">Community Digest</a>
+                <a href="./contact/">Contact</a>
             <a href="./white-bird/">White Bird Archive</a>
           </nav>
           <div class="mobile-drawer__footer">
             <a class="btn btn--crimson" href="./donate/">Support Us</a>
-            <p class="mobile-drawer__meta">Charity organisation (under registration) | Cambridge, UK</p>
           </div>
         </div>
       </div>
     </div>
   </header>
 
+  <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
   <main id="main-content">
-<section class="hero">
+<section class="hero band--white">
   <div class="container">
     <div class="hero__split">
       <div class="hero__copy">
@@ -135,32 +277,31 @@
   </div>
 </section>
 
-<section class="band band--white">
+<section class="band band--dark">
   <div class="container">
     <div class="band-head">
       <div class="band-head__copy">
-        <div class="eyebrow">Four clear pathways</div>
         <h2>How Can We Welcome You?</h2>
         <p class="band-head__lead">Whether you are rebuilding life in Cambridgeshire, looking for cultural events, wishing to volunteer, or supporting children in Ukraine, choose your route below.</p>
       </div>
     </div>
     <div class="pathways-grid">
-      <article class="pathway-col pathway-col--crimson">
+      <article class="pathway-col">
   <h3>Events &amp; Gatherings</h3>
   <p>Monthly Literature &amp; Historical CoffeeHouse, Ukrainian language courses, concerts, and community fairs in Cambridge.</p>
   <a class="inline-link" href="./events/">View events</a>
 </article>
-<article class="pathway-col pathway-col--ink">
+<article class="pathway-col">
   <h3>Become a Member</h3>
   <p>Join Ukrainian HAM to support our ongoing work, receive priority updates, and help shape future community programmes.</p>
   <a class="inline-link" href="./donate/#membership">Explore membership</a>
 </article>
-<article class="pathway-col pathway-col--cobalt">
+<article class="pathway-col">
   <h3>Volunteer &amp; Share Skills</h3>
   <p>From 2 hours a month: host gatherings, support older adults, help with workshops, translation, or the Community Digest.</p>
   <a class="inline-link" href="./volunteer/">Volunteer roles</a>
 </article>
-<article class="pathway-col pathway-col--crimson">
+<article class="pathway-col">
   <h3>Donate &amp; Support Aid</h3>
   <p>Support Cambridge community programmes or targeted aid for seriously ill and orphaned children at City of Goodness.</p>
   <a class="inline-link" href="./donate/#funds">Ways to support</a>
@@ -170,23 +311,21 @@
   </div>
 </section>
 
-<section class="band band--paper">
+<section class="band band--white">
   <div class="container">
     <div class="band-head">
       <div class="band-head__copy">
-        <div class="eyebrow">Our work in Cambridgeshire</div>
         <h2>Our 6 Core Activities</h2>
         <p class="band-head__lead">Every programme connects practical integration and wellbeing with living Ukrainian heritage, art, music, and local community development.</p>
       </div>
       <a class="btn btn--outline btn--sm" href="./programmes/">Read all 6 activities in full</a>
     </div>
-    <div class="mosaic-top">
+    <div class="grid-3">
       <article class="editorial-card">
   <div class="editorial-card__media">
     <img src="../assets/images/act-integration.jpg" alt="Warm sunlit community hall table with tea cups, biscuits, notebooks, and welcoming conversation" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="editorial-card__index">01</span>
     <h3>Integration and Socialisation</h3>
     <p>Supporting displaced Ukrainian families, women with children, youth, and older adults to overcome isolation and participate actively in Cambridge life.</p>
     <div class="editorial-card__footer">
@@ -199,7 +338,6 @@
     <img src="../assets/images/act-volunteers-hall.jpg" alt="Community volunteers organising aid parcels, warm blankets, and pantry supplies in a sunlit British church hall" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="editorial-card__index">02</span>
     <h3>Community Development and Volunteering</h3>
     <p>Grassroots action, partnerships with Cambridge churches, schools and public spaces, volunteer skills development, and a community pantry.</p>
     <div class="editorial-card__footer">
@@ -207,15 +345,11 @@
     </div>
   </div>
 </article>
-
-    </div>
-    <div class="mosaic-bottom">
-      <article class="editorial-card">
+<article class="editorial-card">
   <div class="editorial-card__media">
     <img src="../assets/images/heritage-rushnyk.jpg" alt="Traditional red and black embroidered Ukrainian rushnyk displayed with handmade yellow paper sunflowers" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="editorial-card__index">03</span>
     <h3>Cultural Heritage, Art and Music</h3>
     <p>Concerts of Ukrainian and world music, art exhibitions, traditional crafts, festivals, and support for professional and emerging artists.</p>
     <div class="editorial-card__footer">
@@ -228,7 +362,6 @@
     <img src="../assets/images/proj-mandrivka-inperson.jpg" alt="Sunlit Cambridge study table with open notebooks, pencils, tea mugs, and a blue-and-yellow woven bookmark ribbon" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="editorial-card__index">04</span>
     <h3>Language and Culture</h3>
     <p>Mandrivka in-person Ukrainian courses for Britons, Literature &amp; Historical CoffeeHouse, UCCD Cinema Club, and the White Bird literary competition.</p>
     <div class="editorial-card__footer">
@@ -241,7 +374,6 @@
     <img src="../assets/images/act-festivals-women.jpg" alt="Sunny outdoor Ukrainian-British community festival and family craft fair in a Cambridge park with bunting, embroidered textiles, and sunflowers" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="editorial-card__index">05</span>
     <h3>National Celebrations, Festivals and Support for Women and Children</h3>
     <p>Family workshops, Digital Art &amp; Animation for ages 7-14, City of Goodness support in Chernivtsi, and Children of Ukrainian Heroes.</p>
     <div class="editorial-card__footer">
@@ -254,7 +386,6 @@
     <img src="../assets/images/act-seniors-it.jpg" alt="Older adults learning comfortably on laptops and tablets at a sunlit wooden table in a Cambridge library" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="editorial-card__index">06</span>
     <h3>Older People and Their Integration</h3>
     <p>Combating loneliness, IT School for Seniors, creative wellbeing workshops, gratitude classical concerts, and intergenerational exchange.</p>
     <div class="editorial-card__footer">
@@ -271,7 +402,6 @@
   <div class="container">
     <div class="band-head">
       <div class="band-head__copy">
-        <div class="eyebrow eyebrow--ochre">2022 - 2026 Portfolio</div>
         <h2>Proven Track Record: 16 Projects Since 2022</h2>
         <p class="band-head__lead">From England&#39;s first in-person Ukrainian language course for British adults to IT classes for seniors and aid for children in Ukraine.</p>
       </div>
@@ -283,7 +413,6 @@
     <img src="../assets/images/proj-coffeehouse.jpg" alt="Warm literary and historical salon table with Ukrainian books, coffee cups, and notebooks in Cambridge" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="status-badge status-badge--restored"><span class="status-badge__dot" aria-hidden="true"></span>Restored after pause</span>
     <div class="editorial-card__meta">Monthly since 2023</div>
     <h3>Historical and Literary CoffeeHouse</h3>
     <p>Monthly literary, historical, and cultural gatherings celebrating Ukrainian authors, history, and community conversation in Cambridge.</p>
@@ -294,7 +423,6 @@
     <img src="../assets/images/proj-children-heroes.jpg" alt="Welcoming cultural excursion and creative gathering for the Children of Ukrainian Heroes programme" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="status-badge status-badge--growing"><span class="status-badge__dot" aria-hidden="true"></span>Growing</span>
     <div class="editorial-card__meta">2024 - present</div>
     <h3>Children of Ukrainian Heroes Programme</h3>
     <p>Cultural programme in Cambridge and Windsor with a London volunteer group for Ukrainian children who lost a parent in the war.</p>
@@ -305,7 +433,6 @@
     <img src="../assets/images/proj-concerts.jpg" alt="Chamber music instruments and sheet music prepared in a historic Cambridge concert venue" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="status-badge status-badge--growing"><span class="status-badge__dot" aria-hidden="true"></span>Growing</span>
     <div class="editorial-card__meta">November 2022 - present</div>
     <h3>Concerts of Professional Performers in Cambridge</h3>
     <p>Classical and contemporary music concerts bringing together Ukrainian and international performers with Cambridge&#39;s multicultural audience.</p>
@@ -316,7 +443,6 @@
     <img src="../assets/images/proj-charity-aid.jpg" alt="Carefully packed humanitarian solidarity parcels supporting children and families at City of Goodness in Chernivtsi" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="status-badge status-badge--growing"><span class="status-badge__dot" aria-hidden="true"></span>Growing</span>
     <div class="editorial-card__meta">2022 - present</div>
     <h3>Charity &amp; Volunteer Aid for Ukraine, Children &amp; Families</h3>
     <p>Sustained fundraising and humanitarian solidarity supporting City of Goodness (Chernivtsi) palliative children, evacuated orphans, and families in need.</p>
@@ -331,7 +457,6 @@
   <div class="container">
     <div class="band-head">
       <div class="band-head__copy">
-        <div class="eyebrow">Community voices</div>
         <h2>Publications and Literary Heritage</h2>
         <p class="band-head__lead">Two community-driven cultural initiatives preserving Ukrainian voices across Cambridgeshire and the wider United Kingdom.</p>
       </div>
@@ -342,7 +467,6 @@
     <img src="../assets/images/digest-infoham.jpg" alt="Morning reading table with tablet, reading glasses, herbal tea, and a fresh yellow sunflower" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="status-badge status-badge--restored"><span class="status-badge__dot" aria-hidden="true"></span>Digital Publication</span>
     <h3>HAM Community Digest</h3>
     <p>An accessible online bulletin for Cambridge and Cambridgeshire Ukrainians, with special care for older and housebound readers, UK doctor and lawyer guidance, and community stories.</p>
     <div class="editorial-card__footer">
@@ -355,48 +479,11 @@
     <img src="../assets/images/proj-white-bird.jpg" alt="Open cream notebook with navy fountain pen, handmade white origami bird, and embroidered ribbon on linen" width="1200" height="750" loading="lazy">
   </div>
   <div class="editorial-card__body">
-    <span class="status-badge status-badge--growing"><span class="status-badge__dot" aria-hidden="true"></span>Literary Competition</span>
     <h3>White Bird (Bilyi Ptakh) Archive</h3>
     <p>Ukrainian-language literary competition launched in January 2026 within our Literature &amp; Historical CoffeeHouse, building a works archive and the UK&#39;s first Ukrainian literary almanac.</p>
     <div class="editorial-card__footer">
       <a class="inline-link" href="./white-bird/">Explore White Bird</a>
     </div>
-  </div>
-</article>
-
-    </div>
-  </div>
-</section>
-
-<section class="band band--paper">
-  <div class="container">
-    <div class="band-head">
-      <div class="band-head__copy">
-        <div class="eyebrow">Stand with our community</div>
-        <h2>Get Involved with Ukrainian HAM</h2>
-        <p class="band-head__lead">Every generation matters. Every talent has value. Support community programmes in Cambridge and humanitarian care for children in Ukraine.</p>
-      </div>
-    </div>
-    <div class="grid-3">
-      <article class="accent-panel accent-panel--crimson">
-  <h3>Support Our Work &amp; 3 Funds</h3>
-  <p>Fund vital community work in Cambridge, palliative children (Butterflies) and newborns at City of Goodness, or evacuated orphans from Odesa and Mykolaiv.</p>
-  <div class="editorial-card__footer">
-    <a class="inline-link" href="./donate/#funds">Donate &amp; funds</a>
-  </div>
-</article>
-<article class="accent-panel accent-panel--cobalt">
-  <h3>Volunteer &amp; Open Door for Artists</h3>
-  <p>Share skills across generations, gain UK reference letters after volunteering, or propose a concert, exhibition, or literary evening.</p>
-  <div class="editorial-card__footer">
-    <a class="inline-link" href="./volunteer/">Join as a volunteer</a>
-  </div>
-</article>
-<article class="accent-panel accent-panel--ink">
-  <h3>Become a Member &amp; Partners</h3>
-  <p>Become a member of Ukrainian HAM or partner with us as a Cambridge school, church, venue, or local business to host cultural and community programmes.</p>
-  <div class="editorial-card__footer">
-    <a class="inline-link" href="./donate/#membership">Membership &amp; partnerships</a>
   </div>
 </article>
 
@@ -411,7 +498,7 @@
       <div class="footer-grid">
         <div>
           <div class="footer-brand">
-            <img class="footer-logo" src="../assets/images/ham-logo.jpg" alt="Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM) official circular emblem" width="68" height="68" loading="lazy">
+            <img class="footer-logo" src="../assets/images/ham-logo.jpg" alt="Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM) official circular emblem" width="56" height="56" loading="lazy">
             <div>
               <h2>Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM)</h2>
               <p>Charity organisation (under registration)</p>
@@ -490,7 +577,7 @@
 
   <aside class="consent-banner" id="consent-banner" role="dialog" aria-labelledby="consent-title" hidden>
     <div class="consent-banner__title" id="consent-title">Privacy and cookies (UK GDPR)</div>
-    <p class="consent-banner__text">We use essential browser storage only to remember your language preference (EN/UK) and cookie choice. Optional analytics stay off unless you choose to accept them.</p>
+    <p class="consent-banner__text">We use essential browser storage only to remember your language preference (EN/UA) and cookie choice. Optional analytics stay off unless you choose to accept them.</p>
     <div class="consent-banner__actions">
       <button type="button" class="btn btn--ink btn--sm" data-consent="essential">Essential only</button>
       <button type="button" class="btn btn--outline btn--sm" data-consent="all">Accept analytics</button>

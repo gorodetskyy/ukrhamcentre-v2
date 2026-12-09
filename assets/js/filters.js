@@ -1,46 +1,9 @@
 /* ==========================================================================
-   Ukrainian HAM (Cambridge, UK) - Filters & RFC 5545 .ics Calendar Export
+   Ukrainian HAM (Cambridge, UK) - RFC 5545 .ics Calendar Export
    ========================================================================== */
 
 (function () {
   'use strict';
-
-  function initFilterGroups() {
-    var groups = document.querySelectorAll('[data-filter-group]');
-    groups.forEach(function (group) {
-      var groupName = group.getAttribute('data-filter-group');
-      var buttons = group.querySelectorAll('[data-filter-value]');
-      var items = document.querySelectorAll('[data-filter-target="' + groupName + '"]');
-      var countEl = document.querySelector('[data-filter-count="' + groupName + '"]');
-
-      function applyFilter(value) {
-        var visible = 0;
-        items.forEach(function (item) {
-          var tags = (item.getAttribute('data-tags') || '').split(',').map(function (t) {
-            return t.trim();
-          });
-          var show = value === 'all' || tags.indexOf(value) !== -1;
-          item.hidden = !show;
-          if (show) visible += 1;
-        });
-
-        buttons.forEach(function (btn) {
-          btn.setAttribute('aria-pressed', btn.getAttribute('data-filter-value') === value ? 'true' : 'false');
-        });
-
-        if (countEl) {
-          var template = countEl.getAttribute('data-template') || '{count}';
-          countEl.textContent = template.replace('{count}', String(visible));
-        }
-      }
-
-      buttons.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          applyFilter(btn.getAttribute('data-filter-value'));
-        });
-      });
-    });
-  }
 
   function escapeIcsText(str) {
     return String(str || '')
@@ -97,7 +60,6 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    initFilterGroups();
     initIcsDownloads();
   });
 })();

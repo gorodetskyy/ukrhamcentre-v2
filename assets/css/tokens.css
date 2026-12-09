@@ -1,6 +1,6 @@
 /* ==========================================================================
    Ukrainian Heritage, Art & Music Centre (Ukrainian HAM)
-   Design System Tokens: Cambridge Limestone & Living Heritage
+   Minimalist Architectural Design Tokens: Pure White & Deep Cambridge Ink
    Self-hosted Lora + Inter (Cyrillic & Latin) - Zero external Google Fonts
    ========================================================================== */
 
@@ -119,57 +119,46 @@
 }
 
 :root {
-  /* ------------------------------------------------------------------------
-     Collection 1: Primitives (28 color tokens)
-     ------------------------------------------------------------------------ */
+  /* Palette Primitives: Pure White & Deep Cambridge Ink Navy */
   --ham-white: #FFFFFF;
-  --ham-limestone-paper: #FAF8F4;
-  --ham-limestone-warm: #F2EEE6;
-  --ham-limestone-deep: #E9E3D8;
-  --ham-hairline: #E4DFD5;
-  --ham-hairline-strong: #C5BEB0;
+  --ham-mist: #F7F9FC;
+  --ham-mist-deep: #EDF1F6;
+  --ham-hairline: #E5EAF0;
+  --ham-hairline-strong: #C9D3DF;
 
   --ham-ink-navy: #102033;
-  --ham-ink-navy-hover: #091524;
+  --ham-ink-navy-hover: #0A1524;
   --ham-ink-elevated: #172B42;
-  --ham-ink-border: #263950;
-  --ham-on-dark-muted: #D6DFE8;
-  --ham-on-dark-subtle: #A8B7C7;
+  --ham-ink-border: #243A54;
+  --ham-on-dark-muted: #D5DFEA;
+  --ham-on-dark-subtle: #9FB0C4;
 
-  --ham-charcoal: #161A20;
-  --ham-warm-slate: #4E5968;
+  --ham-charcoal: #111827;
+  --ham-slate: #4B5563;
 
   --ham-crimson: #9E2235;
   --ham-crimson-hover: #7E1929;
-  --ham-crimson-tint: #F7EAEC;
+  --ham-crimson-tint: #F8ECEE;
 
   --ham-cobalt: #1B4D89;
   --ham-cobalt-hover: #133A68;
-  --ham-cobalt-tint: #EAF1F9;
 
   --ham-ochre: #D6A832;
-  --ham-ochre-soft: #F5DC8E;
+  --ham-ochre-soft: #F4DB8D;
 
   --ham-success-bg: #E7F3EC;
   --ham-success-text: #155736;
-  --ham-warn-bg: #FDF4E2;
-  --ham-warn-text: #774D09;
-  --ham-neutral-bg: #EFECE5;
-  --ham-neutral-text: #3C4452;
 
-  /* ------------------------------------------------------------------------
-     Collection 2: Semantic Tokens (39 Figma semantic mappings)
-     ------------------------------------------------------------------------ */
-  --surface-paper: var(--ham-limestone-paper);
+  /* Semantic Surfaces & Text */
   --surface-page: var(--ham-white);
-  --surface-subtle: var(--ham-limestone-warm);
-  --surface-pressed: var(--ham-limestone-deep);
+  --surface-subtle: var(--ham-mist);
+  --surface-pressed: var(--ham-mist-deep);
   --surface-card: var(--ham-white);
   --surface-dark: var(--ham-ink-navy);
   --surface-dark-panel: var(--ham-ink-elevated);
 
   --text-primary: var(--ham-charcoal);
-  --text-secondary: var(--ham-warm-slate);
+  --text-secondary: var(--ham-slate);
   --text-on-dark: var(--ham-white);
   --text-on-dark-muted: var(--ham-on-dark-muted);
   --text-on-dark-subtle: var(--ham-on-dark-subtle);
@@ -188,38 +177,19 @@
   --border-on-dark: var(--ham-ink-border);
   --focus-ring: var(--ham-cobalt);
 
-  --status-growing-bg: var(--ham-success-bg);
-  --status-growing-text: var(--ham-success-text);
-  --status-restored-bg: var(--ham-cobalt-tint);
-  --status-restored-text: var(--ham-cobalt-hover);
-  --status-completed-bg: var(--ham-neutral-bg);
-  --status-completed-text: var(--ham-neutral-text);
-  --status-paused-bg: var(--ham-warn-bg);
-  --status-paused-text: var(--ham-warn-text);
-  --status-development-bg: var(--ham-crimson-tint);
-  --status-development-text: var(--ham-crimson-hover);
+  --feedback-success-bg: var(--ham-success-bg);
+  --feedback-success-text: var(--ham-success-text);
+  --feedback-error-bg: var(--ham-crimson-tint);
+  --feedback-error-text: var(--ham-crimson-hover);
 
-  /* ------------------------------------------------------------------------
-     Collection 3: Layout, Spacing, Radii & Sizes (22 Figma layout tokens)
-     ------------------------------------------------------------------------ */
-  --space-2xs: 4px;
-  --space-xs: 8px;
-  --space-sm: 12px;
-  --space-md: 16px;
-  --space-lg: 24px;
-  --space-xl: 32px;
-  --space-2xl: 48px;
-  --space-3xl: 64px;
-  --space-section: clamp(3rem, 5vw, 5rem);
-  --space-gutter-desktop: 120px;
-  --space-gutter-mobile: 20px;
+  /* Layout, Spacing & Radii */
+  --space-section: clamp(3.75rem, 6vw, 5.75rem);
   --space-gutter: clamp(1.25rem, 4vw, 2.5rem);
 
-  --radius-none: 0px;
   --radius-xs: 4px;
   --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 14px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
   --radius-pill: 999px;
 
   --container-max: 1200px;
@@ -228,19 +198,17 @@
   --header-mobile-height: 68px;
   --tap-min: 44px;
 
-  /* ------------------------------------------------------------------------
-     Typography, Elevation Effects, Scrim & Motion Curves
-     ------------------------------------------------------------------------ */
+  /* Typography, Scrim, Elevation & Motion */
   --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-scale: 1;
 
-  --hero-scrim: linear-gradient(180deg, rgba(16, 32, 51, 0.22) 0%, rgba(16, 32, 51, 0.72) 48%, rgba(16, 32, 51, 0.94) 100%);
+  --hero-scrim: linear-gradient(180deg, rgba(16, 32, 51, 0.2) 0%, rgba(16, 32, 51, 0.72) 48%, rgba(16, 32, 51, 0.94) 100%);
 
-  --shadow-lift: 0 4px 14px rgba(16, 32, 51, 0.06);
-  --shadow-floating: 0 12px 28px rgba(16, 32, 51, 0.1);
-  --shadow-drawer: 0 18px 40px rgba(16, 32, 51, 0.16);
-  --shadow-thumb: 0 2px 6px rgba(16, 32, 51, 0.22);
+  --shadow-lift: 0 8px 24px rgba(16, 32, 51, 0.06);
+  --shadow-floating: 0 14px 32px rgba(16, 32, 51, 0.12);
+  --shadow-drawer: 0 20px 44px rgba(16, 32, 51, 0.14);
+  --shadow-thumb: 0 1px 4px rgba(16, 32, 51, 0.18);
 
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
