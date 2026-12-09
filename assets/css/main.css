@@ -537,7 +537,7 @@ html.is-nav-blurred .nav-backdrop {
   color: var(--text-secondary);
 }
 
-.header-cta {
+.btn.header-cta {
   display: none;
 }
 
@@ -697,7 +697,7 @@ html.is-nav-blurred .nav-backdrop {
 }
 
 @media (min-width: 760px) {
-  .header-cta {
+  .btn.header-cta {
     display: inline-flex;
   }
   .brand-logo {
