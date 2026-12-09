@@ -1,0 +1,23 @@
+# Ukrainian Heritage, Art & Music Centre (Ukrainian HAM)
+
+> Community-led charitable initiative in Cambridge, United Kingdom (charity organisation under registration), supporting Ukrainians, preserving Ukrainian heritage, art, and music, and fostering community development with British society.
+
+## Key Pages (English en-GB)
+- Home: https://gorodetskyy.github.io/ukrhamcentre-v2/en/
+- About & Evidence Base: https://gorodetskyy.github.io/ukrhamcentre-v2/en/about/
+- Governance, Constitution & Public Benefit: https://gorodetskyy.github.io/ukrhamcentre-v2/en/governance/
+- 6 Core Activities: https://gorodetskyy.github.io/ukrhamcentre-v2/en/programmes/
+- 16 Projects Portfolio (2022-2026): https://gorodetskyy.github.io/ukrhamcentre-v2/en/projects/
+- Events Calendar & Archive: https://gorodetskyy.github.io/ukrhamcentre-v2/en/events/
+- White Bird Literary Competition & Archive: https://gorodetskyy.github.io/ukrhamcentre-v2/en/white-bird/
+- Community Digest: https://gorodetskyy.github.io/ukrhamcentre-v2/en/digest/
+- Volunteer Portal: https://gorodetskyy.github.io/ukrhamcentre-v2/en/volunteer/
+- Membership & 3 Charity Donation Funds: https://gorodetskyy.github.io/ukrhamcentre-v2/en/donate/
+- Contact & Support: https://gorodetskyy.github.io/ukrhamcentre-v2/en/contact/
+
+## Ukrainian Mirror (uk)
+- Full Ukrainian mirror available at https://gorodetskyy.github.io/ukrhamcentre-v2/uk/ with 1-to-1 route parity.
+
+## Contact
+- Email: ukrhamcentre@gmail.com
+- Location: Cambridge, United Kingdom

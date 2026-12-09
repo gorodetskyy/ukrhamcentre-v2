@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM) | Cambridge, UK</title>
+  <meta name="description" content="Choose English or Ukrainian for Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM), Cambridge, UK.">
+  <link rel="icon" type="image/png" href="./assets/images/favicon.png">
+  <link rel="stylesheet" href="./assets/css/tokens.css">
+  <link rel="stylesheet" href="./assets/css/main.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('ham_lang');
+        if (saved === 'uk') {
+          window.location.replace('./uk/');
+          return;
+        }
+      } catch (e) {}
+      window.location.replace('./en/');
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=./en/"></noscript>
+</head>
+<body>
+  <main class="band band--paper">
+    <div class="container container--narrow">
+      <div class="band-head">
+        <div class="band-head__copy">
+          <img class="footer-logo" src="./assets/images/ham-logo.jpg" alt="Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM) official circular emblem" width="68" height="68">
+          <h1>Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM)</h1>
+          <p class="band-head__lead">Cambridge, United Kingdom | Charity organisation (under registration)</p>
+        </div>
+      </div>
+      <div class="btn-group">
+        <a class="btn btn--ink" href="./en/">Continue in English (EN)</a>
+        <a class="btn btn--crimson" href="./uk/">Перейти українською (UK)</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
