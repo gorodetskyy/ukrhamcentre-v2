@@ -121,8 +121,8 @@
 :root {
   /* Palette Primitives: Pure White & Deep Cambridge Ink Navy */
   --ham-white: #FFFFFF;
-  --ham-paper: #F4EFE6;
-  --ham-paper-border: #E2D9C9;
+  --ham-paper: #FAF7F2;
+  --ham-paper-border: #ECE6DC;
   --ham-mist: #F7F9FC;
   --ham-mist-deep: #EDF1F6;
   --ham-hairline: #E5EAF0;
