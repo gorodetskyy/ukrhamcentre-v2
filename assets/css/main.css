@@ -194,7 +194,6 @@ html.is-switching-lang main {
   color: var(--text-primary);
 }
 
-.band--white h1,
 .band--white h2,
 .page-hero h1 {
   color: var(--accent-primary);
@@ -399,7 +398,7 @@ html.is-switching-lang main {
   font-size: 0.875rem;
   font-weight: 500;
   line-height: 1.4;
-  color: var(--accent-primary);
+  color: var(--text-primary);
   text-decoration: none;
   white-space: nowrap;
   transition: color 150ms ease;
@@ -415,30 +414,43 @@ html.is-switching-lang main {
   background-color: var(--accent-primary);
   opacity: 0;
   transform: scaleX(0.5);
-  transition: opacity 160ms var(--ease-out), transform 180ms var(--ease-out);
+  transition: opacity 160ms var(--ease-out), transform 180ms var(--ease-out), background-color 150ms ease;
+}
+
+.desktop-nav a[aria-current="page"] {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.desktop-nav a[aria-current="page"]::after {
+  background-color: var(--text-primary);
+  opacity: 0.45;
+  transform: scaleX(1);
+}
+
+.desktop-nav a[aria-expanded="true"],
+.desktop-nav a[aria-current="page"][aria-expanded="true"] {
+  color: var(--accent-primary);
+}
+
+.desktop-nav a[aria-expanded="true"]::after,
+.desktop-nav a[aria-current="page"][aria-expanded="true"]::after {
+  background-color: var(--accent-primary);
+  opacity: 1;
+  transform: scaleX(1);
 }
 
 @media (hover: hover) and (pointer: fine) {
   .desktop-nav a:hover,
-  .desktop-nav a[aria-expanded="true"] {
-    color: var(--accent-primary-hover);
+  .desktop-nav a[aria-current="page"]:hover {
+    color: var(--accent-primary);
   }
   .desktop-nav a:hover::after,
-  .desktop-nav a[aria-expanded="true"]::after {
+  .desktop-nav a[aria-current="page"]:hover::after {
+    background-color: var(--accent-primary);
     opacity: 1;
     transform: scaleX(1);
   }
-}
-
-.desktop-nav a[aria-current="page"] {
-  color: var(--accent-primary-hover);
-  font-weight: 700;
-}
-
-.desktop-nav a[aria-current="page"]::after {
-  background-color: var(--accent-primary);
-  opacity: 1;
-  transform: scaleX(1);
 }
 
 /* Full-Width Expanding Mega-Dropdown Panel */
@@ -679,7 +691,7 @@ html.is-nav-blurred .nav-backdrop {
   font-size: 0.9375rem;
   font-weight: 500;
   line-height: 1.3;
-  color: var(--accent-primary);
+  color: var(--text-primary);
   text-decoration: none;
   border-bottom: 1px solid var(--border-default);
   transition: color 140ms ease;
@@ -689,8 +701,13 @@ html.is-nav-blurred .nav-backdrop {
   border-bottom: 0;
 }
 
+.mobile-nav a:active,
+.mobile-nav a:hover {
+  color: var(--accent-primary);
+}
+
 .mobile-nav a[aria-current="page"] {
-  color: var(--accent-primary-hover);
+  color: var(--text-primary);
   font-weight: 700;
 }
 
