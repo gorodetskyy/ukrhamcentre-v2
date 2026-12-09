@@ -143,9 +143,6 @@
   --ham-cobalt: #1B4D89;
   --ham-cobalt-hover: #133A68;
 
-  --ham-ochre: #D6A832;
-  --ham-ochre-soft: #F4DB8D;
-
   --ham-success-bg: #E7F3EC;
   --ham-success-text: #155736;
 
@@ -162,7 +159,6 @@
   --text-on-dark: var(--ham-white);
   --text-on-dark-muted: var(--ham-on-dark-muted);
   --text-on-dark-subtle: var(--ham-on-dark-subtle);
-  --text-on-dark-ochre: var(--ham-ochre-soft);
 
   --accent-primary: var(--ham-crimson);
   --accent-primary-hover: var(--ham-crimson-hover);
@@ -170,7 +166,6 @@
   --accent-navy-hover: var(--ham-ink-navy-hover);
   --accent-blue: var(--ham-cobalt);
   --accent-blue-hover: var(--ham-cobalt-hover);
-  --accent-ochre: var(--ham-ochre);
 
   --border-default: var(--ham-hairline);
   --border-strong: var(--ham-hairline-strong);
