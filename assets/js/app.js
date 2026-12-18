@@ -61,7 +61,7 @@
     var panels = mega.querySelectorAll('[data-mega-panel]');
     if (!triggers.length || !panels.length) return;
 
-    var desktopMq = window.matchMedia ? window.matchMedia('(min-width: 1120px)') : null;
+    var desktopMq = window.matchMedia ? window.matchMedia('(min-width: 1240px)') : null;
     var activeKey = null;
     var closeTimer = null;
     var hidePanelTimer = null;
@@ -249,7 +249,7 @@
     });
 
     if (window.matchMedia) {
-      var desktopMq = window.matchMedia('(min-width: 1120px)');
+      var desktopMq = window.matchMedia('(min-width: 1240px)');
       var onDesktopChange = function (e) {
         if (e.matches && drawer.classList.contains('is-open')) {
           setOpen(false, false);

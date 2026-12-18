@@ -14,6 +14,18 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://gorodetskyy.github.io/ukrhamcentre-v2/en/about/" />
 </url>
 <url>
+  <loc>https://gorodetskyy.github.io/ukrhamcentre-v2/en/team/</loc>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://gorodetskyy.github.io/ukrhamcentre-v2/en/team/" />
+  <xhtml:link rel="alternate" hreflang="uk" href="https://gorodetskyy.github.io/ukrhamcentre-v2/uk/team/" />
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://gorodetskyy.github.io/ukrhamcentre-v2/en/team/" />
+</url>
+<url>
+  <loc>https://gorodetskyy.github.io/ukrhamcentre-v2/en/history/</loc>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://gorodetskyy.github.io/ukrhamcentre-v2/en/history/" />
+  <xhtml:link rel="alternate" hreflang="uk" href="https://gorodetskyy.github.io/ukrhamcentre-v2/uk/history/" />
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://gorodetskyy.github.io/ukrhamcentre-v2/en/history/" />
+</url>
+<url>
   <loc>https://gorodetskyy.github.io/ukrhamcentre-v2/en/governance/</loc>
   <xhtml:link rel="alternate" hreflang="en-GB" href="https://gorodetskyy.github.io/ukrhamcentre-v2/en/governance/" />
   <xhtml:link rel="alternate" hreflang="uk" href="https://gorodetskyy.github.io/ukrhamcentre-v2/uk/governance/" />
@@ -78,6 +90,18 @@
   <xhtml:link rel="alternate" hreflang="en-GB" href="https://gorodetskyy.github.io/ukrhamcentre-v2/en/about/" />
   <xhtml:link rel="alternate" hreflang="uk" href="https://gorodetskyy.github.io/ukrhamcentre-v2/uk/about/" />
   <xhtml:link rel="alternate" hreflang="x-default" href="https://gorodetskyy.github.io/ukrhamcentre-v2/en/about/" />
+</url>
+<url>
+  <loc>https://gorodetskyy.github.io/ukrhamcentre-v2/uk/team/</loc>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://gorodetskyy.github.io/ukrhamcentre-v2/en/team/" />
+  <xhtml:link rel="alternate" hreflang="uk" href="https://gorodetskyy.github.io/ukrhamcentre-v2/uk/team/" />
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://gorodetskyy.github.io/ukrhamcentre-v2/en/team/" />
+</url>
+<url>
+  <loc>https://gorodetskyy.github.io/ukrhamcentre-v2/uk/history/</loc>
+  <xhtml:link rel="alternate" hreflang="en-GB" href="https://gorodetskyy.github.io/ukrhamcentre-v2/en/history/" />
+  <xhtml:link rel="alternate" hreflang="uk" href="https://gorodetskyy.github.io/ukrhamcentre-v2/uk/history/" />
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://gorodetskyy.github.io/ukrhamcentre-v2/en/history/" />
 </url>
 <url>
   <loc>https://gorodetskyy.github.io/ukrhamcentre-v2/uk/governance/</loc>

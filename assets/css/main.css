@@ -410,7 +410,7 @@ html.is-switching-lang main {
 .desktop-nav {
   display: none;
   align-items: center;
-  gap: 0.25rem;
+  gap: 0.125rem;
 }
 
 .desktop-nav a {
@@ -418,8 +418,8 @@ html.is-switching-lang main {
   display: inline-flex;
   align-items: center;
   min-height: calc(var(--header-desktop-height) - 1px);
-  padding-inline: 0.625rem;
-  font-size: 0.875rem;
+  padding-inline: 0.5rem;
+  font-size: 0.85rem;
   font-weight: 500;
   line-height: 1.4;
   color: #000000;
@@ -431,8 +431,8 @@ html.is-switching-lang main {
 .desktop-nav a::after {
   content: '';
   position: absolute;
-  left: 0.625rem;
-  right: 0.625rem;
+  left: 0.5rem;
+  right: 0.5rem;
   bottom: 0;
   height: 2px;
   background-color: var(--accent-primary);
@@ -755,10 +755,10 @@ html.is-nav-blurred .nav-backdrop {
   }
 }
 
-@media (min-width: 1120px) {
+@media (min-width: 1240px) {
   .header-inner {
     min-height: calc(var(--header-desktop-height) - 1px);
-    gap: 1.25rem;
+    gap: 1rem;
   }
   .brand-link {
     flex-shrink: 0;
@@ -1843,6 +1843,295 @@ html.is-nav-blurred .nav-backdrop {
   line-height: 1.55;
   color: var(--text-secondary);
   border-top: 1px solid var(--border-default);
+}
+
+/* ==========================================================================
+   Split Page Hero (Our History Cover Banner), Our Team Roster & History Archive
+   ========================================================================== */
+.page-hero__split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem 2.75rem;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .page-hero__split {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  }
+}
+
+.page-hero__media {
+  margin: 0;
+  max-width: 560px;
+  border: 1px solid var(--border-paper);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--surface-page);
+  box-shadow: var(--shadow-lift);
+}
+
+.page-hero__media img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Our Team Cards (Typographic-first, future-ready for portrait photos) */
+.team-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.5rem 1.5rem 1.625rem;
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-default);
+  border-top: 3px solid var(--accent-primary);
+  border-radius: var(--radius-md);
+}
+
+.team-card--dark {
+  background-color: var(--surface-dark-panel);
+  border-color: var(--border-on-dark);
+  border-top: 2px solid rgba(255, 255, 255, 0.28);
+}
+
+.team-card__photo {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  border: 1px solid var(--border-default);
+  flex-shrink: 0;
+}
+
+.team-card--dark .team-card__photo {
+  border-color: var(--border-on-dark);
+}
+
+.team-card__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.team-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
+
+.team-card h3 {
+  font-size: 1.1875rem;
+  margin-bottom: 0.45rem;
+}
+
+.team-card__role {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--text-primary);
+  margin-bottom: 0.45rem;
+  max-width: none;
+}
+
+.team-card--dark .team-card__role {
+  color: var(--text-on-dark);
+  font-weight: 400;
+}
+
+.team-card__role:last-child {
+  margin-bottom: 0;
+}
+
+.team-card__creds {
+  margin-top: auto;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border-default);
+  font-size: 0.84375rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin-bottom: 0;
+  max-width: none;
+}
+
+.team-card--dark .team-card__creds {
+  border-top-color: var(--border-on-dark);
+  color: var(--text-on-dark-subtle);
+}
+
+/* Our History Chronological Evidence Archive */
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.75rem, 5vw, 4rem);
+}
+
+.history-entry {
+  padding-top: clamp(2rem, 3.5vw, 2.75rem);
+  border-top: 1px solid var(--border-default);
+}
+
+.history-entry:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.history-entry__head {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem 1.75rem;
+  margin-bottom: 1.25rem;
+}
+
+@media (min-width: 720px) {
+  .history-entry__head {
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+.history-entry__index {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--accent-primary);
+}
+
+.history-entry__title-wrap h3 {
+  font-size: clamp(1.3rem, 2vw, 1.625rem);
+  color: var(--text-primary);
+  margin-bottom: 0.875rem;
+}
+
+.history-meta {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem 1.75rem;
+  margin: 0;
+  padding: 0.9rem 1.125rem;
+  background-color: var(--surface-paper);
+  border: 1px solid var(--border-paper);
+  border-radius: var(--radius-sm);
+}
+
+@media (min-width: 680px) {
+  .history-meta {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.history-meta__item dt {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+  margin-bottom: 0.2rem;
+}
+
+.history-meta__item dd {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
+.history-entry__summary {
+  font-size: 1.03125rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  max-width: 74ch;
+  margin-bottom: 1.75rem;
+}
+
+@media (min-width: 720px) {
+  .history-entry__summary,
+  .history-media {
+    margin-left: 5.25rem;
+  }
+}
+
+.history-media {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 780px) {
+  .history-media--landscape-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .history-media--portrait-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 760px;
+  }
+  .history-media--document-single {
+    max-width: 580px;
+  }
+}
+
+.history-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--surface-card);
+}
+
+.history-video-frame,
+.history-image-frame {
+  position: relative;
+  width: 100%;
+  background-color: var(--surface-dark);
+  overflow: hidden;
+}
+
+.history-media--landscape-pair .history-video-frame {
+  aspect-ratio: 832 / 464;
+}
+
+.history-media--portrait-pair .history-video-frame,
+.history-media--portrait-pair .history-image-frame {
+  aspect-ratio: 9 / 16;
+}
+
+.history-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background-color: var(--surface-dark);
+}
+
+.history-media--portrait-pair .history-image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.history-media--document-single .history-image-frame {
+  background-color: var(--surface-paper);
+}
+
+.history-media--document-single .history-image-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.history-figure figcaption {
+  padding: 0.875rem 1.125rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  border-top: 1px solid var(--border-default);
+  background-color: var(--surface-card);
 }
 
 /* ==========================================================================
