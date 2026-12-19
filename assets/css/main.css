@@ -1935,6 +1935,11 @@ html.is-nav-blurred .nav-backdrop {
   max-width: none;
 }
 
+.team-card__role::first-letter,
+.team-card__creds::first-letter {
+  text-transform: uppercase;
+}
+
 .team-card--dark .team-card__role {
   color: var(--text-on-dark);
   font-weight: 400;
