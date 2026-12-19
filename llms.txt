@@ -5,7 +5,7 @@
 ## Key Pages (English en-GB)
 - Home: https://gorodetskyy.github.io/ukrhamcentre-v2/en/
 - About & Evidence Base: https://gorodetskyy.github.io/ukrhamcentre-v2/en/about/
-- Our Team (3 Trustees & 19 Key People): https://gorodetskyy.github.io/ukrhamcentre-v2/en/team/
+- Our Team (3 Trustees & 20 Key People): https://gorodetskyy.github.io/ukrhamcentre-v2/en/team/
 - Our History & Charitable Evidence Archive: https://gorodetskyy.github.io/ukrhamcentre-v2/en/history/
 - Governance, Constitution & Public Benefit: https://gorodetskyy.github.io/ukrhamcentre-v2/en/governance/
 - 6 Core Activities: https://gorodetskyy.github.io/ukrhamcentre-v2/en/programmes/
