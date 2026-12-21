@@ -331,6 +331,9 @@
         <form data-ham-form data-form-endpoint="" data-subject-prefix="Ukrainian HAM Website" novalidate>
           <input type="text" name="website_url" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
           <input type="hidden" name="utm_attribution" value="">
+          <input type="hidden" name="js_interacted" value="0">
+          <input type="hidden" name="form_token" value="">
+          <input type="hidden" name="lang" value="en">
           <div class="form-grid">
             <div class="field">
               <label for="route_type">How can we help?</label>
@@ -358,7 +361,7 @@
               <textarea id="message" name="message" required></textarea>
             </div>
             <label class="field-checkbox">
-              <input type="checkbox" name="gdpr_consent" required>
+              <input type="checkbox" name="gdpr_consent" value="1" required>
               <span>I agree that Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM) may use these details solely to reply to my enquiry in line with UK GDPR.</span>
             </label>
             <div>
@@ -468,6 +471,6 @@
   </aside>
 
   <script src="../../assets/js/consent.js?v=51acaa78" defer></script>
-  <script src="../../assets/js/app.js?v=d899379e" defer></script>
+  <script src="../../assets/js/app.js?v=1744e315" defer></script>
 </body>
 </html>

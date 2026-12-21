@@ -331,6 +331,41 @@
     var forms = document.querySelectorAll('[data-ham-form]');
     forms.forEach(function (form) {
       var feedback = form.querySelector('[data-form-feedback]');
+      var endpoint = (form.getAttribute('data-form-endpoint') || '').trim();
+      var jsField = form.querySelector('input[name="js_interacted"]');
+      var tokenField = form.querySelector('input[name="form_token"]');
+      var submitBtn = form.querySelector('button[type="submit"]');
+
+      function markInteracted() {
+        if (jsField) {
+          jsField.value = '1';
+        }
+      }
+
+      ['focusin', 'input', 'pointerdown', 'keydown'].forEach(function (evtName) {
+        form.addEventListener(evtName, markInteracted, { once: true });
+      });
+
+      function fetchChallengeToken() {
+        if (endpoint === '' || !tokenField) return;
+        fetch(endpoint + '?challenge=1', {
+          method: 'GET',
+          headers: { Accept: 'application/json' },
+          cache: 'no-store'
+        })
+          .then(function (res) {
+            return res.ok ? res.json() : null;
+          })
+          .then(function (data) {
+            if (data && data.ok && typeof data.token === 'string') {
+              tokenField.value = data.token;
+            }
+          })
+          .catch(function () {});
+      }
+
+      fetchChallengeToken();
+
       form.addEventListener('submit', function (ev) {
         ev.preventDefault();
         var lang = document.documentElement.lang.indexOf('uk') === 0 ? 'uk' : 'en';
@@ -356,8 +391,8 @@
           return;
         }
 
+        markInteracted();
         var formData = new FormData(form);
-        var endpoint = (form.getAttribute('data-form-endpoint') || '').trim();
         var subjectPrefix = form.getAttribute('data-subject-prefix') || 'Ukrainian HAM Inquiry';
         var routeType = String(formData.get('route_type') || 'General').trim();
         var name = String(formData.get('full_name') || '').trim();
@@ -365,24 +400,50 @@
         var message = String(formData.get('message') || '').trim();
 
         if (endpoint !== '') {
+          if (submitBtn) submitBtn.disabled = true;
           fetch(endpoint, {
             method: 'POST',
             headers: { Accept: 'application/json' },
             body: formData
           })
             .then(function (res) {
-              if (!res.ok) throw new Error('Request failed');
-              showFeedback(
-                feedback,
-                'success',
-                lang === 'uk'
-                  ? 'Дякуємо! Ваше звернення надіслано команді Ukrainian HAM.'
-                  : 'Thank you. Your message has been sent to the Ukrainian HAM team.'
-              );
-              form.reset();
+              return res
+                .json()
+                .catch(function () {
+                  return null;
+                })
+                .then(function (data) {
+                  return { status: res.status, ok: res.ok, data: data };
+                });
+            })
+            .then(function (result) {
+              if (result.ok && result.data && result.data.ok) {
+                showFeedback(
+                  feedback,
+                  'success',
+                  result.data.message ||
+                    (lang === 'uk'
+                      ? 'Дякуємо! Ваше звернення надіслано команді Ukrainian HAM.'
+                      : 'Thank you. Your message has been sent to the Ukrainian HAM team.')
+                );
+                form.reset();
+                fetchChallengeToken();
+                return;
+              }
+              if (result.status >= 400 && result.status < 500 && result.data && result.data.error) {
+                showFeedback(feedback, 'error', result.data.error);
+                if (result.data.code === 'expired' || result.data.code === 'invalid_token') {
+                  fetchChallengeToken();
+                }
+                return;
+              }
+              openMailtoFallback(subjectPrefix, routeType, name, email, message, feedback, lang);
             })
             .catch(function () {
               openMailtoFallback(subjectPrefix, routeType, name, email, message, feedback, lang);
+            })
+            .finally(function () {
+              if (submitBtn) submitBtn.disabled = false;
             });
         } else {
           openMailtoFallback(subjectPrefix, routeType, name, email, message, feedback, lang);
