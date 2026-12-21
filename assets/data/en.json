@@ -1,0 +1,1266 @@
+{
+  "lang": "en",
+  "htmlLang": "en-GB",
+  "otherLang": "uk",
+  "siteName": "Ukrainian Heritage, Art & Music Centre (Ukrainian HAM)",
+  "brandTitle": "Ukrainian HAM",
+  "brandSub": "Heritage, Art & Music Centre",
+  "statusBadge": "Charity organisation (under registration)",
+  "location": "Cambridge, United Kingdom",
+  "email": "ukrhamcentre@gmail.com",
+  "domain": "https://gorodetskyy.github.io/ukrhamcentre-v2",
+  "skipToContent": "Skip to main content",
+  "breadcrumbsHome": "Home",
+  "mobileHomeLabel": "Home",
+  "mobileDrawerExtraLink": {
+    "key": "white-bird",
+    "label": "White Bird Archive",
+    "path": "white-bird/"
+  },
+  "mobileDrawerMeta": "Charity organisation (under registration) | Cambridge, UK",
+  "a11y": {
+    "menuOpen": "Open navigation menu",
+    "primaryNav": "Primary navigation",
+    "mobileNav": "Mobile navigation",
+    "breadcrumb": "Breadcrumb",
+    "logoAlt": "Ukrainian Heritage, Art & Music Centre (Ukrainian HAM) official circular emblem",
+    "langSwitchLabel": "Switch language to Ukrainian (Перемкнути на українську)"
+  },
+  "nav": [
+    {
+      "key": "about",
+      "label": "About",
+      "path": "about/",
+      "summary": "Our story, charitable mission, evidence base, and UK governance.",
+      "allLabel": "All about Ukrainian HAM",
+      "topics": [
+        { "label": "Who We Are", "path": "about/#who-we-are" },
+        { "label": "Mission & Vision", "path": "about/#mission" },
+        { "label": "Who Benefits", "path": "about/#who-benefits" },
+        { "label": "Creative Health Evidence", "path": "about/#evidence" },
+        { "label": "Our Cambridge Community", "path": "about/#community" },
+        { "label": "Our Team (Trustees & Key People)", "path": "team/" },
+        { "label": "Our History & Impact Archive", "path": "history/" },
+        { "label": "Governance & Constitution", "path": "governance/" },
+        { "label": "Charitable Objects", "path": "governance/#objects" },
+        { "label": "Public Benefit & Policies", "path": "governance/#policies" }
+      ]
+    },
+    {
+      "key": "team",
+      "label": "Our Team",
+      "path": "team/",
+      "summary": "The three trustees and twenty key volunteers, coordinators, and mentors guiding Ukrainian HAM in Cambridge.",
+      "allLabel": "Meet our full team",
+      "topics": [
+        { "label": "Board of Trustees (3)", "path": "team/#trustees" },
+        { "label": "Our Key People (20)", "path": "team/#key-people" },
+        { "label": "Volunteer With Us", "path": "volunteer/" },
+        { "label": "Governance & Constitution", "path": "governance/" }
+      ]
+    },
+    {
+      "key": "history",
+      "label": "Our History",
+      "path": "history/",
+      "summary": "Verified chronological record of Ukrainian HAM concerts, marches, commendations, and charitable public benefit since 2022.",
+      "allLabel": "Explore our full history",
+      "topics": [
+        { "label": "Downing Site Church Concert (Feb 2023)", "path": "history/#downing-site-church-feb-2023" },
+        { "label": "London Vyshyvanka Day March (2023)", "path": "history/#london-vyshyvanka-march-2023" },
+        { "label": "Edutainment UK Commendation (Dec 2024)", "path": "history/#edutainment-uk-2024-commendation" },
+        { "label": "16 Projects Portfolio (2022-2026)", "path": "projects/" },
+        { "label": "Governance & Public Benefit", "path": "governance/" }
+      ]
+    },
+    {
+      "key": "programmes",
+      "label": "Our Work",
+      "path": "programmes/",
+      "summary": "Six core pillars connecting community support with living Ukrainian culture.",
+      "allLabel": "All 6 core activities",
+      "topics": [
+        { "label": "Integration & Socialisation", "path": "programmes/#integration" },
+        { "label": "Community Development & Volunteering", "path": "programmes/#community-development" },
+        { "label": "Cultural Heritage, Art & Music", "path": "programmes/#heritage-art-music" },
+        { "label": "Language & Culture", "path": "programmes/#language-culture" },
+        { "label": "Festivals, Women & Children", "path": "programmes/#women-children-festivals" },
+        { "label": "Older People & Integration", "path": "programmes/#older-people" }
+      ]
+    },
+    {
+      "key": "projects",
+      "label": "Projects",
+      "path": "projects/",
+      "summary": "Sixteen real initiatives delivered across Cambridge since November 2022.",
+      "allLabel": "Explore all 16 projects",
+      "columns": 3,
+      "topics": [
+        { "label": "Historical - Literary CoffeeShop", "path": "projects/#coffeehouse" },
+        { "label": "White Bird Literary Competition", "path": "projects/#white-bird" },
+        { "label": "Mandrivka Language Course (In-Person)", "path": "projects/#mandrivka-inperson" },
+        { "label": "Mandrivka 3-Day Intensive", "path": "projects/#mandrivka-short" },
+        { "label": "Ukrainian Cinema Club (UCCD)", "path": "projects/#uccd" },
+        { "label": "IT School for Seniors", "path": "projects/#it-seniors" },
+        { "label": "Digital Art & Animation (Ages 8-14)", "path": "projects/#digital-art-kids" },
+        { "label": "Children of Ukrainian Heroes", "path": "projects/#children-of-heroes" },
+        { "label": "Octopus Creative Studio", "path": "projects/#octopus-studio" },
+        { "label": "Youth Fitness Dance", "path": "projects/#fitness-dance" },
+        { "label": "Fine & Contemporary Art Workshops", "path": "projects/#art-workshops" },
+        { "label": "Festivals, Exhibitions & Fairs", "path": "projects/#festivals-fairs" },
+        { "label": "Professional Concerts in Cambridge", "path": "projects/#concerts" },
+        { "label": "Seniors Fitness Rhythmic", "path": "projects/#seniors-rhythmic" },
+        { "label": "Volunteer Legal Advisory", "path": "projects/#legal-support" },
+        { "label": "Charity & Volunteer Aid for Ukraine", "path": "projects/#charity-aid" }
+      ]
+    },
+    {
+      "key": "events",
+      "label": "Events",
+      "path": "events/",
+      "summary": "Gatherings, concerts, courses, and milestones across Cambridge venues.",
+      "allLabel": "View full calendar",
+      "topics": [
+        { "label": "About Cambridge Venues", "path": "events/#venues" },
+        { "label": "Upcoming Events & Gatherings", "path": "events/#upcoming" },
+        { "label": "Historical - Literary CoffeeShop", "path": "events/#literature-historical-coffeehouse-jan-2027" },
+        { "label": "Mandrivka Ukrainian Course", "path": "events/#mandrivka-ukrainian-for-britons-2027" },
+        { "label": "White Bird 2027 Readings", "path": "events/#white-bird-2027-launch" },
+        { "label": "Chamber Music Charity Concert", "path": "events/#cambridge-charity-concert-spring-2027" },
+        { "label": "Past Milestones Archive", "path": "events/#archive" }
+      ]
+    },
+    {
+      "key": "volunteer",
+      "label": "Volunteer",
+      "path": "volunteer/",
+      "summary": "Flexible roles from 2 hours a month, onboarding, and artist proposals.",
+      "allLabel": "Volunteer overview",
+      "topics": [
+        { "label": "Six Flexible Volunteer Roles", "path": "volunteer/#roles" },
+        { "label": "5-Step Onboarding Journey", "path": "volunteer/#onboarding" },
+        { "label": "How We Support Volunteers", "path": "volunteer/#support" },
+        { "label": "Volunteering Questions", "path": "volunteer/#faq" }
+      ]
+    },
+    {
+      "key": "digest",
+      "label": "Digest",
+      "megaTitle": "Community Digest",
+      "path": "digest/",
+      "summary": "Community bulletin, editorial rubrics, and the White Bird archive.",
+      "allLabel": "Read Community Digest",
+      "topics": [
+        { "label": "About the Community Digest", "path": "digest/#welcome" },
+        { "label": "Inside Each Issue (6 Rubrics)", "path": "digest/#rubrics" },
+        { "label": "Write or Contribute", "path": "digest/#contribute" },
+        { "label": "White Bird Literary Archive", "path": "white-bird/" },
+        { "label": "2026 Archive & UK Almanac", "path": "white-bird/#archive" }
+      ]
+    },
+    {
+      "key": "contact",
+      "label": "Contact",
+      "path": "contact/",
+      "summary": "Reach our Cambridge team for support, membership, donations, or partnerships.",
+      "allLabel": "Contact & support",
+      "topics": [
+        { "label": "Direct Contact Details", "path": "contact/#direct" },
+        { "label": "Send a Message", "path": "contact/#message-form" },
+        { "label": "Become a Member", "path": "donate/#membership" },
+        { "label": "Donate & 3 Charity Funds", "path": "donate/#funds" },
+        { "label": "Governance & Documents", "path": "governance/" }
+      ]
+    }
+  ],
+  "headerCta": { "label": "Support Us", "path": "donate/" },
+  "footer": {
+    "aboutText": "A community-led charitable initiative in Cambridge supporting displaced Ukrainians, preserving Ukrainian heritage, art, and music, and building lasting bridges with British society.",
+    "emailLabel": "Email",
+    "exploreTitle": "Explore",
+    "getInvolvedTitle": "Get Involved",
+    "transparencyTitle": "Legal & Governance",
+    "linksExplore": [
+      { "label": "About Ukrainian HAM", "path": "about/" },
+      { "label": "Our Team", "path": "team/" },
+      { "label": "Our History", "path": "history/" },
+      { "label": "6 Core Activities", "path": "programmes/" },
+      { "label": "16 Projects Portfolio", "path": "projects/" },
+      { "label": "Events & Archive", "path": "events/" },
+      { "label": "White Bird Literary Archive", "path": "white-bird/" },
+      { "label": "Community Digest", "path": "digest/" }
+    ],
+    "linksInvolved": [
+      { "label": "Become a Member", "path": "donate/#membership" },
+      { "label": "Donate & 3 Charity Funds", "path": "donate/#funds" },
+      { "label": "Volunteer With Us", "path": "volunteer/" },
+      { "label": "Contact & Support", "path": "contact/" }
+    ],
+    "linksGovernance": [
+      { "label": "Constitution & Charitable Objects", "path": "governance/#objects" },
+      { "label": "Public Benefit Statement", "path": "governance/#public-benefit" },
+      { "label": "Safeguarding & Policies", "path": "governance/#policies" },
+      { "label": "Ethical Fundraising & Gift Aid", "path": "governance/#legal-notices" }
+    ],
+    "legalBandTitle": "Legal Information, Charity Registration & Governance",
+    "legalBandItems": [
+      {
+        "label": "Full Official & Bank Account Name",
+        "text": "Ukrainian Heritage, Art & Music Centre (Ukrainian HAM). Always use the full legal name for UK bank transfers so Confirmation of Payee checks succeed cleanly."
+      },
+      {
+        "label": "Registration & Gift Aid Status",
+        "text": "Charity organisation (under registration) with the Charity Commission for England and Wales. Gift Aid (+25%) will be enabled once formal registration numbers are issued."
+      },
+      {
+        "label": "Public Benefit & Community Development",
+        "text": "All community events, educational programmes, and partnerships with Cambridge businesses and venues are delivered strictly for charitable Public Benefit and community development, never independent commercial gain. Ethical fundraising due diligence applies to all contributions."
+      }
+    ],
+    "copyright": "Ukrainian Heritage, Art & Music Centre (Ukrainian HAM), Cambridge, United Kingdom.",
+    "photoCredit": "Hero photograph by Peter Nixon, Cambridge Ukrainian community archive.",
+    "cookieBtn": "Cookie settings"
+  },
+  "consent": {
+    "title": "Privacy and cookies (UK GDPR)",
+    "text": "We use essential browser storage only to remember your language preference (EN/UA) and cookie choice. Optional analytics stay off unless you choose to accept them.",
+    "accept": "Accept analytics",
+    "essential": "Essential only"
+  },
+  "home": {
+    "metaTitle": "Ukrainian Heritage, Art & Music Centre (Ukrainian HAM) | Cambridge, UK",
+    "metaDesc": "Community-led charitable initiative in Cambridge supporting Ukrainians, preserving heritage, art, and music, and building bridges between Ukrainian and British communities.",
+    "heroEyebrow": "Cambridge, United Kingdom | Charity under registration",
+    "heroTitle": "Ukrainian Heritage, Art & Music Centre - Ukrainian HAM",
+    "heroLead": "We support Ukraine and Ukrainians in Cambridge and Cambridgeshire in rebuilding their lives, keeping their cultural heritage alive, and building bridges between Ukrainian and British traditions.",
+    "heroPrimary": { "label": "Support Our Work", "path": "donate/#funds" },
+    "heroSecondary": { "label": "Upcoming Events", "path": "events/" },
+    "heroPhotoAlt": "Ukrainian flag flying in daylight beside the historic stonework of King's College Chapel in Cambridge",
+    "trustItems": [
+      { "label": "Cambridge & Cambridgeshire", "value": "Active community, cultural & aid programmes since November 2022" },
+      { "label": "16 Real Projects", "value": "Language courses, concerts, literary salons, youth & senior initiatives" },
+      { "label": "Open to Everyone", "value": "Welcoming Ukrainian families, British neighbours, artists & volunteers" }
+    ],
+    "welcomeEyebrow": "Four clear pathways",
+    "welcomeTitle": "How Can We Welcome You?",
+    "welcomeLead": "Whether you are rebuilding life in Cambridgeshire, looking for cultural events, wishing to volunteer, or supporting children in Ukraine, choose your route below.",
+    "welcomeCards": [
+      {
+        "accent": "crimson",
+        "title": "Events & Gatherings",
+        "text": "Monthly Historical - Literary CoffeeShop, Ukrainian language courses, concerts, and community fairs in Cambridge.",
+        "linkLabel": "View events",
+        "path": "events/"
+      },
+      {
+        "accent": "ink",
+        "title": "Become a Member",
+        "text": "Join Ukrainian HAM to support our ongoing work, receive priority updates, and help shape future community programmes.",
+        "linkLabel": "Explore membership",
+        "path": "donate/#membership"
+      },
+      {
+        "accent": "cobalt",
+        "title": "Volunteer & Share Skills",
+        "text": "From 2 hours a month: host gatherings, support older adults, help with workshops, translation, or the Community Digest.",
+        "linkLabel": "Volunteer roles",
+        "path": "volunteer/"
+      },
+      {
+        "accent": "crimson",
+        "title": "Donate & Support Aid",
+        "text": "Support Cambridge community programmes or targeted aid for seriously ill and orphaned children at City of Goodness.",
+        "linkLabel": "Ways to support",
+        "path": "donate/#funds"
+      }
+    ],
+    "activitiesEyebrow": "Our work in Cambridgeshire",
+    "activitiesTitle": "Our 6 Core Activities",
+    "activitiesLead": "Every programme connects practical integration and wellbeing with living Ukrainian heritage, art, music, and local community development.",
+    "activitiesAllLabel": "Read all 6 activities in full",
+    "activityCardLinkLabel": "Learn more",
+    "projectsEyebrow": "2022 - 2026 Portfolio",
+    "projectsTitle": "Proven Track Record: 16 Projects Since 2022",
+    "projectsLead": "From England's first in-person Ukrainian language course for British adults to IT classes for seniors and aid for children in Ukraine.",
+    "projectsAllLabel": "Explore all 16 projects",
+    "featuredProjectIds": ["coffeehouse", "children-of-heroes", "concerts", "charity-aid"],
+    "spotlightEyebrow": "Community voices",
+    "spotlightTitle": "Publications and Literary Heritage",
+    "spotlightLead": "Two community-driven cultural initiatives preserving Ukrainian voices across Cambridgeshire and the wider United Kingdom.",
+    "spotlights": [
+      {
+        "image": "digest-infoham.jpg",
+        "imageAlt": "Morning reading table with tablet, reading glasses, herbal tea, and a fresh yellow sunflower",
+        "title": "HAM Community Digest",
+        "text": "An accessible online bulletin for Cambridge and Cambridgeshire Ukrainians, with special care for older and housebound readers, UK doctor and lawyer guidance, and community stories.",
+        "linkLabel": "Read Community Digest",
+        "path": "digest/"
+      },
+      {
+        "image": "proj-white-bird.jpg",
+        "imageAlt": "Official yellow-and-blue circular emblem of the White Bird (Bilyi Ptakh) Ukrainian Literary Competition by Ukrainian HAM",
+        "title": "White Bird (Bilyi Ptakh) Archive",
+        "text": "Ukrainian-language literary competition launched in January 2026 within our Historical - Literary CoffeeShop, building a works archive and the UK's first Ukrainian literary almanac.",
+        "linkLabel": "Explore White Bird",
+        "path": "white-bird/"
+      }
+    ],
+    "involvedEyebrow": "Stand with our community",
+    "involvedTitle": "Get Involved with Ukrainian HAM",
+    "involvedLead": "Every generation matters. Every talent has value. Support community programmes in Cambridge and humanitarian care for children in Ukraine.",
+    "involvedCards": [
+      {
+        "accent": "crimson",
+        "title": "Support Our Work & 3 Funds",
+        "text": "Fund vital community work in Cambridge, palliative children (Butterflies) and newborns at City of Goodness, or evacuated orphans from Odesa and Mykolaiv.",
+        "linkLabel": "Donate & funds",
+        "path": "donate/#funds"
+      },
+      {
+        "accent": "cobalt",
+        "title": "Volunteer & Open Door for Artists",
+        "text": "Share skills across generations, gain UK reference letters after volunteering, or propose a concert, exhibition, or literary evening.",
+        "linkLabel": "Join as a volunteer",
+        "path": "volunteer/"
+      },
+      {
+        "accent": "ink",
+        "title": "Become a Member & Partners",
+        "text": "Become a member of Ukrainian HAM or partner with us as a Cambridge school, church, venue, or local business to host cultural and community programmes.",
+        "linkLabel": "Membership & partnerships",
+        "path": "donate/#membership"
+      }
+    ]
+  },
+  "activities": [
+    {
+      "id": "integration",
+      "title": "Integration and Socialisation",
+      "short": "Supporting displaced Ukrainian families, women with children, youth, and older adults to overcome isolation and participate actively in Cambridge life.",
+      "image": "act-integration.jpg",
+      "imageAlt": "Warm sunlit community hall table with tea cups, biscuits, notebooks, and welcoming conversation",
+      "body": "We support Ukrainians who sought refuge in the United Kingdom because of war, particularly women with children, young adults, and older people who need social integration and intercultural understanding across Cambridge and surrounding towns.",
+      "bullets": [
+        "Building communication networks between Ukrainian-speaking and English-speaking communities",
+        "Hosting regular gatherings that encourage socialisation and practical new knowledge",
+        "Creating accessible volunteering pathways and active civic participation",
+        "Running intercultural events in collaboration with local voluntary organisations",
+        "Combating social isolation and integration barriers with certified Ukrainian-speaking sociologists and psychologists"
+      ]
+    },
+    {
+      "id": "community-development",
+      "title": "Community Development and Volunteering",
+      "short": "Grassroots action, partnerships with Cambridge churches, schools and public spaces, volunteer skills development, and a community pantry.",
+      "image": "act-volunteers-hall.jpg",
+      "imageAlt": "Community volunteers organising aid parcels, warm blankets, and pantry supplies in a sunlit British church hall",
+      "body": "A resilient community grows through shared action. We build a supportive Ukrainian community across Cambridge and Cambridgeshire where members share skills, knowledge, and practical help.",
+      "bullets": [
+        "Community-led grassroots projects and local initiatives",
+        "Volunteer recruitment, induction, and practical skills development",
+        "Partnerships with Cambridge churches, public spaces, schools, universities, and local organisations",
+        "Community fundraising and coordinated humanitarian initiatives",
+        "Developing and stocking a community pantry (hromadska komora) for mutual support"
+      ]
+    },
+    {
+      "id": "heritage-art-music",
+      "title": "Cultural Heritage, Art and Music",
+      "short": "Concerts of Ukrainian and world music, art exhibitions, traditional crafts, festivals, and support for professional and emerging artists.",
+      "image": "heritage-rushnyk.jpg",
+      "imageAlt": "Traditional red and black embroidered Ukrainian rushnyk displayed with handmade yellow paper sunflowers",
+      "body": "We share Ukrainian cultural identity and artistic traditions with wide public audiences, creating welcoming spaces for creativity, dialogue, and cultural exchange.",
+      "bullets": [
+        "Concerts of Ukrainian and international classical and contemporary music",
+        "Art exhibitions and hands-on creative workshops",
+        "Ukrainian traditional crafts and folk art",
+        "Public cultural celebrations and community festivals",
+        "Collaboration with professional and emerging artists, supporting their creative practice"
+      ]
+    },
+    {
+      "id": "language-culture",
+      "title": "Language and Culture",
+      "short": "Mandrivka in-person Ukrainian courses for Britons, Historical - Literary CoffeeShop, UCCD Cinema Club, and the White Bird literary competition.",
+      "image": "proj-mandrivka-inperson.jpg",
+      "imageAlt": "Ukrainian teacher in blue dress leading an in-person Mandrivka Ukrainian language lesson on verb conjugation in Cambridge",
+      "body": "We promote Ukrainian language, literature, history, and traditions through lifelong educational programmes that introduce British and international audiences to Ukraine.",
+      "bullets": [
+        "Author-designed Mandrivka courses: England's first in-person Ukrainian language classes for British adult learners",
+        "First Ukrainian Historical - Literary CoffeeShop, running since 2023",
+        "Literary meetings, reading clubs, and History of Ukraine workshops from Kyivan Rus to the present",
+        "Ukrainian Club Cinema and Documentary (UCCD) screenings and discussions",
+        "Publishing projects and the White Bird literary competition preparing the UK's first Ukrainian literary almanac"
+      ]
+    },
+    {
+      "id": "women-children-festivals",
+      "title": "National Celebrations, Festivals and Support for Women and Children",
+      "short": "Family workshops, Digital Art & Animation for ages 7-14, City of Goodness support in Chernivtsi, and Children of Ukrainian Heroes.",
+      "image": "act-festivals-women.jpg",
+      "imageAlt": "Sunny outdoor Ukrainian-British community festival and family craft fair in a Cambridge park with bunting, embroidered textiles, and sunflowers",
+      "body": "We act as an ambassador for Ukrainian women and children across Cambridge and Cambridgeshire, creating welcoming spaces that strengthen families, confidence, and emotional wellbeing.",
+      "bullets": [
+        "Creative, artistic, and educational workshops for children and adults",
+        "Reading and visual arts programmes, including an original Digital Art & Animation course for children aged 7-14",
+        "National festivals, fairs, and family celebrations",
+        "Opportunities for women to share skills, knowledge, and experience through creative workshops",
+        "Fundraising for seriously ill children, orphans, and war-affected families in Ukraine (City of Goodness, Chernivtsi)",
+        "Active participation in the volunteer-funded Children of Ukrainian Heroes programme in Cambridge and Windsor, initiated by Ukraine's Ambassador to the UK, General Valerii Zaluzhnyi"
+      ]
+    },
+    {
+      "id": "older-people",
+      "title": "Older People and Their Integration",
+      "short": "Combating loneliness, IT School for Seniors, creative wellbeing workshops, gratitude classical concerts, and intergenerational exchange.",
+      "image": "act-seniors-it.jpg",
+      "imageAlt": "Smiling older Ukrainian participants learning digital skills with smartphones and laptops around a classroom table at Cambridge IT School",
+      "body": "We encourage older Ukrainians to remain socially active, respected, and connected, valuing their professional knowledge and life experience across generations.",
+      "bullets": [
+        "Social and cultural gatherings designed to overcome loneliness and social isolation",
+        "IT School for Seniors helping older adults navigate today's digital world with confidence",
+        "Creative workshops and shared activities supporting emotional balance and mental wellbeing",
+        "Classical and academic music concerts expressing practical gratitude to the British host community",
+        "Local Ukrainian-British cultural meetings where older adults share heritage and lived experience"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "coffeehouse",
+      "title": "Historical - Literary CoffeeShop",
+      "period": "Monthly since 2023",
+      "category": "language-culture",
+      "image": "proj-coffeehouse.jpg",
+      "imageAlt": "Open book with golden wheat stalks rising from its pages against a blue and yellow Ukrainian backdrop",
+      "summary": "Monthly literary, historical, and cultural gatherings celebrating Ukrainian authors, history, and community conversation in Cambridge."
+    },
+    {
+      "id": "white-bird",
+      "title": "White Bird (Bilyi Ptakh) Ukrainian Literary Competition",
+      "period": "Since January 2026",
+      "category": "language-culture",
+      "image": "proj-white-bird.jpg",
+      "imageAlt": "Official yellow-and-blue circular emblem of the White Bird (Bilyi Ptakh) Ukrainian Literary Competition by Ukrainian HAM",
+      "summary": "Ukrainian-language literary competition building a public digital archive of 2026 works and preparing the UK's first Ukrainian literary almanac."
+    },
+    {
+      "id": "mandrivka-short",
+      "title": "Mandrivka 3-Day Ukrainian Language & Culture Course for Britons",
+      "period": "3-5 August 2026",
+      "category": "language-culture",
+      "image": "proj-mandrivka-3day.jpg",
+      "imageAlt": "Poster for Free Ukrainian Classes Mandrivka (3-5 August 2026 at Cambridge Central Library) featuring Cossack Mamai and motanka dolls",
+      "summary": "Intensive three-day introduction to Ukrainian language, history, and traditions designed for British adult learners."
+    },
+    {
+      "id": "mandrivka-inperson",
+      "title": "Ukrainian Language and Culture for Britons (In-Person)",
+      "period": "Since March 2026",
+      "category": "language-culture",
+      "image": "proj-mandrivka-inperson.jpg",
+      "imageAlt": "Ukrainian teacher in blue dress leading an in-person Mandrivka Ukrainian language lesson on verb conjugation in Cambridge",
+      "summary": "England's first ongoing in-person Ukrainian language and cultural course tailored for British adult learners in Cambridge."
+    },
+    {
+      "id": "uccd",
+      "title": "Ukrainian Club Cinema and Documentary (UCCD)",
+      "period": "February - August 2025",
+      "category": "language-culture",
+      "image": "proj-cinema-uccd.jpg",
+      "imageAlt": "Cinema projection screen in Cambridge presenting the documentary film Cuba & Alaska at a Ukrainian HAM UCCD screening",
+      "summary": "Curated screenings and public discussions of Ukrainian feature films and documentary cinema."
+    },
+    {
+      "id": "it-seniors",
+      "title": "IT School for Seniors (6-Month Course)",
+      "period": "February - July 2025",
+      "category": "older-people",
+      "image": "act-seniors-it.jpg",
+      "imageAlt": "Smiling older Ukrainian participants learning digital skills with smartphones and laptops around a classroom table at Cambridge IT School",
+      "summary": "Six-month practical digital literacy programme helping older Ukrainians use smartphones, online services, and digital tools safely."
+    },
+    {
+      "id": "digital-art-kids",
+      "title": "Digital Art and Animation Class for Children (Ages 8-14)",
+      "period": "February - July 2025",
+      "category": "women-children-festivals",
+      "image": "proj-digital-art.jpg",
+      "imageAlt": "Colourful Ukrainian HAM Digital Art & Animation class banner for ages 8-15 surrounded by animated characters",
+      "summary": "Six-month author-led creative technology course teaching illustration, storytelling, and animation to young learners."
+    },
+    {
+      "id": "children-of-heroes",
+      "title": "Children of Ukrainian Heroes Programme",
+      "period": "2024 - present",
+      "category": "women-children-festivals",
+      "image": "proj-children-heroes.jpg",
+      "imageAlt": "Ukrainian children, teenagers, and community hosts smiling and waving beneath a festive greenery arch in Cambridge",
+      "summary": "Cultural programme in Cambridge and Windsor with a London volunteer group for Ukrainian children who lost a parent in the war."
+    },
+    {
+      "id": "octopus-studio",
+      "title": "Octopus Children's Creative Studio",
+      "period": "October 2024",
+      "category": "women-children-festivals",
+      "image": "act-children-art.jpg",
+      "imageAlt": "Printed leaflets for Ukrainian Cam Studio craft, art, and music workshops with community photo and local council logos",
+      "summary": "Hands-on arts and crafts studio nurturing children's imagination, friendship, and emotional wellbeing."
+    },
+    {
+      "id": "fitness-dance",
+      "title": "Youth Fitness Dance Class",
+      "period": "July 2025",
+      "category": "integration",
+      "image": "proj-youth-dance.jpg",
+      "imageAlt": "Youth Fitness Dance instructor and participants stretching arms upward in a community studio with blue-and-yellow ribbons",
+      "summary": "Energetic group movement and dance sessions promoting physical health, confidence, and peer connection for young people."
+    },
+    {
+      "id": "art-workshops",
+      "title": "Fine and Contemporary Art Workshops (Youth & Adults)",
+      "period": "February 2023 - October 2025",
+      "category": "heritage-art-music",
+      "image": "proj-fine-art.jpg",
+      "imageAlt": "Twelve Ukrainian workshop participants standing outdoors behind hand-painted floral tote bags and an embroidered rushnyk",
+      "summary": "Multi-year cycle of visual art and contemporary creative workshops welcoming both beginners and experienced artists."
+    },
+    {
+      "id": "festivals-fairs",
+      "title": "Festivals, Street Celebrations, Art Exhibitions & Fairs",
+      "period": "2023 - present",
+      "category": "women-children-festivals",
+      "image": "proj-festivals-fairs.jpg",
+      "imageAlt": "Ukrainian and British community members gathering on King's Parade in central Cambridge with Ukrainian flags, vyshyvankas, and sunflowers",
+      "summary": "Open public cultural celebrations across Cambridge bringing Ukrainian and British neighbours together through craft, food, music, and art."
+    },
+    {
+      "id": "concerts",
+      "title": "Concerts of Professional Performers in Cambridge",
+      "period": "November 2022 - present",
+      "category": "heritage-art-music",
+      "image": "proj-concerts.jpg",
+      "imageAlt": "Velvety Shades of Autumn concert poster featuring vocalist Olesia Shkafarak and pianist Kristin Loretta Barone with Ukrainian HAM emblem",
+      "summary": "Classical and contemporary music concerts bringing together Ukrainian and international performers with Cambridge's multicultural audience."
+    },
+    {
+      "id": "seniors-rhythmic",
+      "title": "Seniors Fitness Rhythmic Class",
+      "period": "Cambridge",
+      "category": "older-people",
+      "image": "proj-seniors-rhythmic.jpg",
+      "imageAlt": "Light-filled hall set up for gentle Seniors Fitness Rhythmic movement sessions",
+      "summary": "Gentle rhythmic movement programme designed specifically for older adults to support mobility, balance, and joyful social connection."
+    },
+    {
+      "id": "legal-support",
+      "title": "Volunteer Legal Advisory Support",
+      "period": "Cambridge",
+      "category": "integration",
+      "image": "proj-legal-support.jpg",
+      "imageAlt": "Advisory table with a white cup and OSCE/ODIHR booklets on safety and referral mechanisms for Ukrainian refugee women",
+      "summary": "Volunteer-led signposting and legal information sessions helping Ukrainian residents navigate everyday UK questions."
+    },
+    {
+      "id": "charity-aid",
+      "title": "Charity & Volunteer Aid for Ukraine, Children & Families",
+      "period": "2022 - present",
+      "category": "community-development",
+      "image": "proj-charity-aid.jpg",
+      "imageAlt": "Taped humanitarian aid boxes packed in Cambridge for delivery to Ukraine, children, and families in need",
+      "summary": "Sustained fundraising and humanitarian solidarity supporting City of Goodness (Chernivtsi) palliative children, evacuated orphans, and families in need."
+    }
+  ],
+  "about": {
+    "metaTitle": "About Us | Ukrainian Heritage, Art & Music Centre (Ukrainian HAM)",
+    "metaDesc": "Who we are, our mission, vision, beneficiaries, and UK Creative Health evidence base in Cambridge.",
+    "breadcrumb": "About",
+    "eyebrow": "Our story & mission",
+    "title": "About Ukrainian Heritage, Art & Music Centre (Ukrainian HAM)",
+    "lead": "A grassroots, community-led charitable initiative in Cambridge supporting Ukrainians affected by war and displacement while sharing Ukrainian heritage, art, and music with British society.",
+    "whoTitle": "Who We Are",
+    "whoBody": [
+      "Ukrainian Heritage, Art & Music Centre (Ukrainian HAM) was founded in Cambridge to support Ukrainians rebuilding their lives in the United Kingdom and to bring people together through culture, education, and mutual support.",
+      "Since 2022, thousands of Ukrainians have arrived in the UK seeking safety. Many work, study, and contribute locally while still facing isolation and the practical realities of starting again. We help turn displacement into opportunity through integration, skills sharing, intergenerational solidarity, and cultural dialogue."
+    ],
+    "missionTitle": "Our Mission and Vision",
+    "missionBody": "Our mission is to empower Ukrainians to realise their potential, share their knowledge and talents, preserve their cultural identity, and build lasting bridges with British communities through knowledge, creativity, dialogue, and mutual respect. Every generation matters. Every talent has value. Every person deserves an opportunity to belong and contribute.",
+    "whoBenefitsTitle": "Who Benefits",
+    "whoBenefits": [
+      "Ukrainian refugees and displaced individuals and families across Cambridge and Cambridgeshire",
+      "Children, young people, women, and older adults experiencing loneliness or barriers to integration",
+      "Artists, musicians, educators, volunteers, and emerging community leaders",
+      "British families, hosts, and the wider multicultural community of Cambridge",
+      "Local schools, churches, cultural venues, and civic partners working for public benefit"
+    ],
+    "whoBenefitsCta": "Explore Our 6 Core Activities",
+    "evidenceEyebrow": "UK Creative Health Evidence",
+    "evidenceTitle": "Why Culture and Connection Matter (UK Grantmaker Evidence)",
+    "evidenceLead": "Culture is not a luxury separate from humanitarian support. Independent UK and international health research demonstrates that creative participation directly improves wellbeing and social integration.",
+    "evidenceCards": [
+      {
+        "title": "WHO 2019 Arts and Health Evidence Review",
+        "text": "Synthesises over 3,000 studies showing that engagement in music, visual arts, and community cultural life reduces social isolation, supports trauma recovery, and strengthens mental and physical health."
+      },
+      {
+        "title": "UK APPG Creative Health Review",
+        "text": "Recognises community arts and heritage initiatives as practical, cost-effective tools for active ageing, preventative mental wellbeing, and local community development across the UK."
+      }
+    ],
+    "galleryEyebrow": "Cambridge community life",
+    "galleryTitle": "Our Cambridge Community",
+    "galleryCaption": "Members and guests of the Cambridge Ukrainian community gathering in traditional vyshyvankas at a public cultural event. This photograph celebrates our broader community rather than representing trustees.",
+    "galleryAlt": "Cambridge Ukrainian community members gathered together wearing traditional embroidered vyshyvankas in front of the Ukrainian flag"
+  },
+  "governance": {
+    "metaTitle": "Governance, Constitution & Public Benefit | Ukrainian HAM",
+    "metaDesc": "Charitable Objects, Constitution, Public Benefit statement, and transparency policies of Ukrainian Heritage, Art & Music Centre (Ukrainian HAM).",
+    "breadcrumb": "Governance",
+    "eyebrow": "Ukrainian Heritage, Art & Music Centre (Ukrainian HAM)",
+    "title": "Governance, Constitution and Public Benefit",
+    "lead": "Transparency and public accountability guide everything we do. This page sets out our legal status, Charitable Objects, Public Benefit commitment, and governance policies.",
+    "statusTitle": "Registration Status: Charity organisation (under registration)",
+    "statusText": "Ukrainian Heritage, Art & Music Centre (Ukrainian HAM) operates under a formal Constitution adopted by its trustees and is currently completing registration with the Charity Commission for England and Wales. Our official charity number will be published here as soon as registration is finalised.",
+    "objectsEyebrow": "Constitution & Charitable Purposes",
+    "objectsTitle": "Our Charitable Objects (Purposes)",
+    "objectsLead": "Consistent with our Constitution and Public Benefit framework, Ukrainian HAM advances charitable purposes for public benefit through six interconnected areas centred on community development, integration, education, cultural heritage, and humanitarian relief:",
+    "objectsList": [
+      {
+        "title": "Supporting Ukrainians & Building New Lives",
+        "text": "Supporting Ukrainian refugees, displaced families, and individuals facing hardship as they adapt to life in the UK by reducing social isolation, improving wellbeing, encouraging independence, and creating opportunities for education, volunteering, skills development, and participation in British community life."
+      },
+      {
+        "title": "Empowering Talent, Knowledge & Experience",
+        "text": "Recognising the professional qualifications, intellectual abilities, creativity, and practical experience Ukrainians bring to British society, supporting educators, professionals, artists, musicians, and emerging leaders to contribute to local community development."
+      },
+      {
+        "title": "Older People & Intergenerational Solidarity",
+        "text": "Supporting older Ukrainians to remain active, independent, socially connected, and valued, creating opportunities to volunteer, teach, gain digital skills, and share life experience across generations."
+      },
+      {
+        "title": "Children, Education & Future Generations",
+        "text": "Contributing to the education, creativity, and wellbeing of children and young people through workshops, digital arts, reading programmes, and cooperation with educational institutions in Ukraine and the UK."
+      },
+      {
+        "title": "Ukrainian Heritage, Arts & Cultural Education",
+        "text": "Preserving and advancing public education in Ukrainian language, literature, history, traditions, music, and contemporary art through concerts, exhibitions, language courses, literary gatherings, and festivals."
+      },
+      {
+        "title": "Community Development, Partnerships & Humanitarian Relief",
+        "text": "Developing partnerships with local authorities, churches, schools, cultural venues, charities, and responsible local businesses strictly for public benefit, alongside targeted humanitarian relief for war-affected children and families in Ukraine through trusted partners."
+      }
+    ],
+    "publicBenefitEyebrow": "Public accountability",
+    "publicBenefitTitle": "Public Benefit Commitment",
+    "publicBenefitBody": "Every event, partnership, and collaboration with Cambridge organisations or local businesses is undertaken strictly to advance our charitable Objects for the benefit of the public, never as an independent goal of commercial gain. Activities are open, inclusive, and structured to benefit both displaced Ukrainians and the wider multicultural community of Cambridge and Cambridgeshire.",
+    "publicBenefitPrimaryCta": "View Our 16 Projects Track Record",
+    "publicBenefitSecondaryCta": "Request Governance Copies",
+    "legalNoticesTitle": "Gift Aid, Bank Account Name & Ethical Fundraising",
+    "legalNotices": [
+      {
+        "accent": "crimson",
+        "title": "UK Bank Transfers (Confirmation of Payee)",
+        "text": "Always address bank transfers using our exact full official name: Ukrainian Heritage, Art & Music Centre (not a shortened abbreviation) so UK bank Confirmation of Payee checks pass cleanly without warnings."
+      },
+      {
+        "accent": "cobalt",
+        "title": "Gift Aid (+25%) Status",
+        "text": "Ukrainian HAM is currently a charity organisation under registration with the Charity Commission for England and Wales. Gift Aid (+25%) will be activated automatically once formal registration numbers are issued."
+      },
+      {
+        "accent": "ink",
+        "title": "Ethical Fundraising",
+        "text": "We maintain clear fund separation between Cambridge operations and City of Goodness humanitarian aid, conduct due diligence on major gifts, and decline funding from sanctioned or unethical sources."
+      }
+    ],
+    "policiesEyebrow": "Charity Commission standards",
+    "policiesTitle": "Governance Documents and Policies",
+    "policiesLead": "Our core governance documents have been prepared in line with UK voluntary-sector standards. Published PDF downloads will appear below as each document is finalised for public web release; copies are available immediately on request via ukrhamcentre@gmail.com.",
+    "policies": [
+      {
+        "title": "Constitution & Charitable Objects",
+        "type": "Core Governing Document",
+        "status": "Available on request via ukrhamcentre@gmail.com (PDF upload in progress)"
+      },
+      {
+        "title": "Public Benefit Statement",
+        "type": "Charity Registration Document",
+        "status": "Summary published above; full PDF available on request via ukrhamcentre@gmail.com"
+      },
+      {
+        "title": "Safeguarding Children & Vulnerable Adults",
+        "type": "Safeguarding Policy",
+        "status": "Active internal standard; public PDF release in progress"
+      },
+      {
+        "title": "Privacy & UK GDPR Notice",
+        "type": "Data Protection",
+        "status": "Minimal data collection, zero unauthorised trackers; full PDF available on request"
+      },
+      {
+        "title": "Ethical Fundraising & Donations Policy",
+        "type": "Financial Integrity",
+        "status": "Clear fund separation (Cambridge HAM vs City of Goodness), due diligence on major gifts"
+      },
+      {
+        "title": "Complaints & Equality Policy",
+        "type": "Accountability",
+        "status": "Open complaints route via ukrhamcentre@gmail.com reviewed by trustees"
+      }
+    ]
+  },
+  "programmes": {
+    "metaTitle": "Our 6 Core Activities | Ukrainian HAM",
+    "metaDesc": "Explore all six core activities of Ukrainian Heritage, Art & Music Centre in Cambridge and Cambridgeshire.",
+    "breadcrumb": "Our Work",
+    "eyebrow": "Six core pillars",
+    "title": "Our 6 Core Activities",
+    "lead": "From certified psychological and socialisation support to England's first in-person Ukrainian language course for British learners, every activity strengthens wellbeing and community development.",
+    "transitionEyebrow": "Real impact in Cambridge",
+    "transitionTitle": "See These Activities in Action Across 16 Projects",
+    "transitionBody": "Explore every community, educational, artistic, and humanitarian project delivered by Ukrainian HAM since November 2022.",
+    "transitionCta": "Explore all 16 projects"
+  },
+  "projectsPage": {
+    "metaTitle": "Our Projects (2022-2026) | Ukrainian HAM",
+    "metaDesc": "Track record of 16 community, educational, cultural, and humanitarian projects delivered by Ukrainian HAM since 2022.",
+    "breadcrumb": "Projects",
+    "eyebrow": "Verified track record",
+    "title": "Our Projects (2022 - 2026)",
+    "lead": "Sixteen community, educational, artistic, and humanitarian initiatives delivered by Ukrainian HAM across Cambridge since 2022."
+  },
+  "eventsPage": {
+    "metaTitle": "Events Calendar & Archive | Ukrainian HAM (Cambridge, UK)",
+    "metaDesc": "Upcoming events, recurring programmes, and past milestones of Ukrainian HAM across Cambridge venues.",
+    "breadcrumb": "Events",
+    "eyebrow": "Cambridge cultural calendar",
+    "title": "Events Calendar and Archive",
+    "lead": "Concerts, literary evenings, Ukrainian language classes, workshops, and family celebrations welcoming both Ukrainian and British neighbours in Cambridge.",
+    "venueNoticeTitle": "About Our Venues in Cambridge",
+    "venueNoticeBody": "Ukrainian HAM does not currently have a permanent dedicated building for the Ukrainian community. For each gathering, concert, or workshop, we select and announce an accessible Cambridge venue (local churches, community halls, libraries, or cultural spaces) that best suits the event's aim and audience.",
+    "upcomingTitle": "Upcoming Events & Regular Programmes",
+    "archiveTitle": "Past Milestones Archive",
+    "icsBtn": "Download .ics",
+    "gcalBtn": "Google Calendar",
+    "inquireBtn": "Register / Ask venue details",
+    "events": [
+      {
+        "slug": "literature-historical-coffeehouse-jan-2027",
+        "section": "upcoming",
+        "title": "Ukrainian Historical - Literary CoffeeShop (Monthly Gathering)",
+        "dateLabel": "Monthly series | Next session: January 2027",
+        "venue": "Cambridge venue announced to registered guests",
+        "image": "proj-coffeehouse.jpg",
+        "imageAlt": "Open book with golden wheat stalks rising from its pages against a blue and yellow Ukrainian backdrop",
+        "startIso": "2027-01-17T15:00:00Z",
+        "endIso": "2027-01-17T17:30:00Z",
+        "icsStart": "20270117T150000Z",
+        "icsEnd": "20270117T173000Z",
+        "summary": "Our signature literary and historical salon running since 2023: Ukrainian literature readings, historical discussions from Kyivan Rus to modern Ukraine, and warm community conversation."
+      },
+      {
+        "slug": "mandrivka-ukrainian-for-britons-2027",
+        "section": "upcoming",
+        "title": "Mandrivka: In-Person Ukrainian Language & Culture for British Adults",
+        "dateLabel": "Winter-Spring 2027 intake",
+        "venue": "Central Cambridge learning venue (announced on registration)",
+        "image": "proj-mandrivka-inperson.jpg",
+        "imageAlt": "Ukrainian teacher in blue dress leading an in-person Mandrivka Ukrainian language lesson on verb conjugation in Cambridge",
+        "startIso": "2027-01-23T10:30:00Z",
+        "endIso": "2027-01-23T12:30:00Z",
+        "icsStart": "20270123T103000Z",
+        "icsEnd": "20270123T123000Z",
+        "summary": "England's first in-person Ukrainian language and cultural course tailored for British adult learners. Friendly small-group sessions blending practical Ukrainian with culture and history."
+      },
+      {
+        "slug": "white-bird-2027-launch",
+        "section": "upcoming",
+        "title": "White Bird (Bilyi Ptakh) 2027 Literary Launch & Readings",
+        "dateLabel": "Spring 2027 | Submissions & readings",
+        "venue": "Cambridge cultural space (announced prior to event)",
+        "image": "proj-white-bird.jpg",
+        "imageAlt": "Official yellow-and-blue circular emblem of the White Bird (Bilyi Ptakh) Ukrainian Literary Competition by Ukrainian HAM",
+        "startIso": "2027-02-14T16:00:00Z",
+        "endIso": "2027-02-14T18:30:00Z",
+        "icsStart": "20270214T160000Z",
+        "icsEnd": "20270214T183000Z",
+        "summary": "Celebrating works from the 2026 White Bird competition, previewing the UK's first Ukrainian literary almanac, and opening the 2027 season."
+      },
+      {
+        "slug": "cambridge-charity-concert-spring-2027",
+        "section": "upcoming",
+        "title": "Ukrainian & International Chamber Music Charity Concert",
+        "dateLabel": "Spring 2027 | Community concert",
+        "venue": "Cambridge church or concert hall (announced ahead of date)",
+        "image": "proj-concerts.jpg",
+        "imageAlt": "Velvety Shades of Autumn concert poster featuring vocalist Olesia Shkafarak and pianist Kristin Loretta Barone with Ukrainian HAM emblem",
+        "startIso": "2027-03-14T18:00:00Z",
+        "endIso": "2027-03-14T20:00:00Z",
+        "icsStart": "20270314T180000Z",
+        "icsEnd": "20270314T200000Z",
+        "summary": "Professional Ukrainian and international musicians performing classical and traditional works in gratitude to the Cambridge community and in support of charitable programmes."
+      },
+      {
+        "slug": "mandrivka-3day-aug-2026",
+        "section": "archive",
+        "title": "Mandrivka 3-Day Intensive Course for Britons",
+        "dateLabel": "3-5 August 2026",
+        "venue": "Cambridge, UK",
+        "image": "proj-mandrivka-3day.jpg",
+        "imageAlt": "Poster for Free Ukrainian Classes Mandrivka (3-5 August 2026 at Cambridge Central Library) featuring Cossack Mamai and motanka dolls",
+        "summary": "Three-day Ukrainian language and cultural immersion course for British participants."
+      },
+      {
+        "slug": "it-school-seniors-2025",
+        "section": "archive",
+        "title": "IT School for Seniors & Children's Digital Art Graduation",
+        "dateLabel": "February - July 2025",
+        "venue": "Cambridge, UK",
+        "image": "act-seniors-it.jpg",
+        "imageAlt": "Smiling older Ukrainian participants learning digital skills with smartphones and laptops around a classroom table at Cambridge IT School",
+        "summary": "Six-month parallel learning programmes equipping older Ukrainians with essential digital skills and children aged 8-14 with digital art and animation."
+      }
+    ]
+  },
+  "whiteBird": {
+    "metaTitle": "White Bird (Bilyi Ptakh) Literary Competition & Archive | Ukrainian HAM",
+    "metaDesc": "Ukrainian-language literary competition White Bird (2026 archive and 2027 season) preparing the first Ukrainian literary almanac in the UK.",
+    "breadcrumb": "White Bird",
+    "eyebrow": "Literary competition & archive",
+    "title": "White Bird (Bilyi Ptakh) Literary Competition and Archive",
+    "lead": "Born within our Historical - Literary CoffeeShop, the White Bird competition celebrates contemporary Ukrainian prose and poetry written across the United Kingdom.",
+    "overviewTitle": "About the Project",
+    "overviewBody": [
+      "Initiated and led by Vitalii Rozhdaiev, the first season of White Bird ran from January to August 2026 as part of the Ukrainian Historical - Literary CoffeeShop in Cambridge.",
+      "This page serves as the permanent home for the 2026 digital library of competition works, our editorial preparation toward the first Ukrainian-language literary almanac published in the United Kingdom, and announcements for White Bird 2027."
+    ],
+    "imageAlt": "Official yellow-and-blue circular emblem of the White Bird (Bilyi Ptakh) Ukrainian Literary Competition by Ukrainian HAM",
+    "pillarsTitle": "Three Stages of the Literary Archive",
+    "pillars": [
+      {
+        "title": "2026 Competition Archive",
+        "text": "A dedicated digital reading library preserving selected poems, essays, and short stories from the January-August 2026 competition. Works are being curated with author permissions for publication here."
+      },
+      {
+        "title": "First UK Ukrainian Almanac",
+        "text": "Selected competition works are being edited into a printed and digital Ukrainian-language literary almanac in the United Kingdom."
+      },
+      {
+        "title": "White Bird 2027 Season",
+        "text": "Authors, poets, readers, and literary volunteers across the UK are invited to express interest in joining the 2027 season."
+      }
+    ],
+    "ctaEyebrow": "Open call 2027",
+    "ctaTitle": "Submit a Work or Join White Bird 2027",
+    "ctaText": "Write to ukrhamcentre@gmail.com with the subject 'White Bird' or use our contact form to share your manuscript or join the editorial volunteers.",
+    "ctaBtn": "Contact the White Bird Team"
+  },
+  "digest": {
+    "metaTitle": "Community Digest | Ukrainian HAM",
+    "metaDesc": "Digital community bulletin covering Ukrainian life in Cambridge and Cambridgeshire, UK doctor and lawyer advice, public services, and City of Goodness charity updates.",
+    "breadcrumb": "Community Digest",
+    "eyebrow": "Digital community bulletin",
+    "title": "HAM Community Digest",
+    "lead": "A community-run online bulletin covering Ukrainian life across Cambridge and Cambridgeshire, created especially to keep older, housebound, and newly arrived residents connected.",
+    "editorsLabel": "Editorial Team",
+    "editorsText": "Chief Editor: Vitalii Rozhdaiev | Deputy Chief Editor: Oleksandr Valchuk",
+    "welcomeTitle": "Dear Friends",
+    "welcomeBody": [
+      "Our Community Digest is a digital publication covering events, stories, and practical life in the Ukrainian community of Cambridge and Cambridgeshire, alongside stories of families who found refuge in the UK or remain in Ukraine.",
+      "We believe this digest offers vital encouragement for older people and residents whose health or disability prevents them from attending in-person gatherings. We hope every issue helps readers feel heard, connected, and supported by a caring community."
+    ],
+    "imageAlt": "Morning reading table with tablet, reading glasses, herbal tea, and a fresh yellow sunflower",
+    "rubricsEyebrow": "Inside each issue",
+    "rubricsTitle": "What You Will Find in the Community Digest",
+    "rubrics": [
+      {
+        "title": "Cambridgeshire Services Directory",
+        "text": "Clear guides to public, council, and voluntary organisations across Cambridgeshire where residents can turn for practical help."
+      },
+      {
+        "title": "Ukrainian Doctors & Lawyers in the UK",
+        "text": "Accessible informational articles and guidance prepared with Ukrainian medical and legal professionals living in Britain."
+      },
+      {
+        "title": "UK-Wide Ukrainian Community News",
+        "text": "Updates and shared experience from Ukrainian communities across neighbouring counties and across the United Kingdom."
+      },
+      {
+        "title": "Ukrainian HAM History & Activities",
+        "text": "Chronicles of our volunteer initiative in Cambridge, upcoming gatherings, and spotlights on community projects."
+      },
+      {
+        "title": "Charity Rubric: City of Goodness (Chernivtsi)",
+        "text": "Transparent reports on our community fundraising supporting palliative children, mothers, newborns, and evacuated orphans in Chernivtsi."
+      },
+      {
+        "title": "Reader Stories & Debuts",
+        "text": "Honest personal essays on adapting to a new language and cultural environment, neighbours, work, and everyday resilience."
+      }
+    ],
+    "volunteerEyebrow": "Contribute to the next edition",
+    "volunteerTitle": "Write or Volunteer for the Community Digest",
+    "volunteerBody": "Every issue relies on community volunteers: teachers, doctors, librarians, linguists, psychologists, and neighbours willing to share useful knowledge or tell their story. We warmly welcome new contributors.",
+    "volunteerBtn": "Send a Story or Join the Digest Team"
+  },
+  "volunteer": {
+    "metaTitle": "Volunteer With Us | Ukrainian HAM (Cambridge, UK)",
+    "metaDesc": "Flexible volunteer micro-roles from 2 hours a month, 5-step onboarding, UK reference letters, and Open Door for artists in Cambridge.",
+    "breadcrumb": "Volunteer",
+    "eyebrow": "From 2 hours a month",
+    "title": "Volunteer With Ukrainian HAM",
+    "lead": "Share your time, warmth, or professional skills from as little as 2 hours a month. Volunteers of all ages (18+, including older adults) are welcome.",
+    "rolesTitle": "Six Flexible Volunteer Roles",
+    "rolesLead": "Choose a regular monthly micro-role or propose a one-off creative, educational, or musical session in Cambridge.",
+    "heroImageAlt": "Community volunteers organising aid parcels, warm blankets, and pantry supplies in a sunlit British church hall",
+    "roles": [
+      {
+        "title": "Community Event Host",
+        "hours": "2-4 hours / month",
+        "text": "Welcome guests at CoffeeShop evenings, concerts, and community fairs, help with hospitality, and ensure newcomers feel at home."
+      },
+      {
+        "title": "Older People Companion & Support",
+        "hours": "2-3 hours / month",
+        "text": "Support older Ukrainian guests with friendly conversation, workshop seating, or help attending cultural gatherings."
+      },
+      {
+        "title": "Bilingual Coordinator & Translator",
+        "hours": "2-4 hours / month",
+        "text": "Bridge Ukrainian and English during events, translate community notices, or support British-Ukrainian dialogue."
+      },
+      {
+        "title": "Workshop & Children's Activity Assistant",
+        "hours": "3-5 hours / month",
+        "text": "Assist art, music, digital creativity, or reading instructors during family and youth workshops (DBS check where working with children)."
+      },
+      {
+        "title": "Communications, Photo & Community Digest",
+        "hours": "2-4 hours / month",
+        "text": "Photograph public events, write community stories, or contribute medical, legal, educational, or cultural articles to our Community Digest."
+      },
+      {
+        "title": "Open Door for Artists & Initiators",
+        "hours": "Project-based",
+        "text": "Musicians, painters, writers, and community leaders proposing a concert, exhibition, reading club, or workshop in Cambridge."
+      }
+    ],
+    "onboardingEyebrow": "Clear onboarding",
+    "onboardingTitle": "Simple 5-Step Volunteer Journey",
+    "steps": [
+      { "title": "Apply", "text": "Send a short note via our contact form or email ukrhamcentre@gmail.com." },
+      { "title": "Intro Chat", "text": "An informal conversation about your interests, skills, and availability." },
+      { "title": "Checks", "text": "Basic safeguarding alignment (and DBS check if working with children or vulnerable adults)." },
+      { "title": "Induction", "text": "Meet the organisers, learn how our venues work, and choose your first event." },
+      { "title": "Start", "text": "Join the team, make lasting friends, and request a UK reference letter after 3-6 months." }
+    ],
+    "supportBoxTitle": "How We Support Our Volunteers",
+    "supportBoxText": "We value every volunteer's time and career journey. Active volunteers can request UK reference letters for employment or study after 3-6 months of regular contribution, and reasonable pre-agreed event expenses are covered in line with our Expense Form process.",
+    "supportBoxCta": "Apply to Volunteer",
+    "faqTitle": "Volunteering Questions",
+    "faqs": [
+      {
+        "q": "Do I need to speak both Ukrainian and English?",
+        "a": "No. Some roles are ideal for Ukrainian speakers, some for British English speakers, and others for bilingual volunteers. Everyone can contribute."
+      },
+      {
+        "q": "Can older adults or retirees volunteer?",
+        "a": "Yes. Intergenerational solidarity is at the heart of Ukrainian HAM. We strongly value the experience, mentorship, and practical wisdom of older volunteers."
+      },
+      {
+        "q": "Do I need a DBS check before applying?",
+        "a": "Not to apply. DBS checks are only required for specific roles working directly with children or vulnerable adults, and we guide you through the process during onboarding."
+      }
+    ]
+  },
+  "donate": {
+    "metaTitle": "Support Us, Membership & Charity Funds | Ukrainian HAM",
+    "metaDesc": "Become a member of Ukrainian HAM or donate to Cambridge community programmes and City of Goodness children's care in Chernivtsi.",
+    "breadcrumb": "Support Us",
+    "eyebrow": "Membership & 3 charity funds",
+    "title": "Support Ukrainian HAM and Become a Member",
+    "lead": "Your membership and generosity sustain community programmes in Cambridge and deliver compassionate help to seriously ill and orphaned children in Ukraine.",
+    "membershipTitle": "Become a Ukrainian HAM Member",
+    "membershipBody": "Membership strengthens the long-term independence of Ukrainian Heritage, Art & Music Centre. Members stay closely connected to our calendar, receive community updates and Community Digest editions, enjoy priority invitations to cultural events, and help shape new programmes for Cambridge families.",
+    "membershipPhotoAlt": "Community members sharing tea, cultural programmes, and mutual support in Cambridge",
+    "membershipSteps": [
+      "Open to Ukrainian and British residents, students, families, and friends of Ukraine across Cambridgeshire",
+      "Simple annual or regular membership contribution (details sent upon enquiry while online checkout is being finalised)",
+      "100% of contributions support charitable activities and public benefit"
+    ],
+    "membershipBtn": "Apply for Membership",
+    "fundsEyebrow": "Transparent fund separation",
+    "fundsTitle": "Three Clear Ways Your Donation Helps",
+    "fundsLead": "When making a contribution, you can choose whether to support our local Cambridge work or one of our two humanitarian funds for City of Goodness (Misto Dobra, Chernivtsi).",
+    "funds": [
+      {
+        "title": "Ukrainian HAM Community & Cultural Work (Cambridge)",
+        "text": "Funds venue hire in Cambridge churches and halls, educational programmes, workshops for women, children, and older adults, free community gatherings, and our Community Digest."
+      },
+      {
+        "title": "City of Goodness: Palliative Sick Children ('Butterflies') & Newborns",
+        "text": "Supports palliative care for seriously ill children known as 'Butterflies', as well as newborn babies and their mothers sheltered at the City of Goodness (Misto Dobra) in Chernivtsi."
+      },
+      {
+        "title": "City of Goodness: Evacuated Orphans & Pet Therapy",
+        "text": "Supports orphaned children evacuated from Odesa and Mykolaiv children's homes hosted at City of Goodness since 2023, alongside 1,000 rescued animals providing therapeutic care for seriously ill children."
+      }
+    ],
+    "howToGiveTitle": "How to Make a Contribution",
+    "howToGiveBody": "To receive official bank details or arrange a card contribution, contact us at ukrhamcentre@gmail.com. For UK bank transfers, always use our exact full official account name: Ukrainian Heritage, Art & Music Centre (not a shortened abbreviation) so Confirmation of Payee checks pass cleanly. Gift Aid (+25%) is currently disabled while registration with the Charity Commission for England and Wales is in progress.",
+    "howToGivePrimaryCta": "Request Donation Details"
+  },
+  "contact": {
+    "metaTitle": "Contact & Support | Ukrainian HAM (Cambridge, UK)",
+    "metaDesc": "Reach Ukrainian Heritage, Art & Music Centre in Cambridge for community support, membership, volunteering, partnerships, or press.",
+    "breadcrumb": "Contact",
+    "eyebrow": "Cambridge & Cambridgeshire",
+    "title": "Contact and Community Support",
+    "lead": "Whether you need community signposting, want to join as a member or volunteer, or wish to partner with Ukrainian HAM in Cambridge, send us a message below.",
+    "directTitle": "Direct Contact",
+    "directEmailLabel": "Official Email",
+    "directLocationLabel": "Area Served",
+    "directLocationValue": "Cambridge and Cambridgeshire, United Kingdom",
+    "directStatusLabel": "Registration Status",
+    "directStatusValue": "Charity organisation (under registration)",
+    "directLegalNameLabel": "Official Organisation Name",
+    "directLegalNameValue": "Ukrainian Heritage, Art & Music Centre (Ukrainian HAM)",
+    "guidanceTitle": "How We Can Help",
+    "guidanceItems": [
+      "Community signposting and integration support across Cambridge and Cambridgeshire",
+      "Membership applications, volunteering, and Open Door proposals for artists and musicians",
+      "Donation guidance, UK bank details, and City of Goodness humanitarian aid enquiries",
+      "Governance document copies, partnerships with Cambridge venues, and press enquiries"
+    ],
+    "formTitle": "Send a Message",
+    "routeLabel": "How can we help?",
+    "routes": [
+      { "value": "Community Support", "label": "Get Community Support / Integration Help" },
+      { "value": "Membership", "label": "Become a Ukrainian HAM Member" },
+      { "value": "Volunteer or Artist", "label": "Volunteer or Propose an Art / Music Project" },
+      { "value": "Donation or Charity Aid", "label": "Donations, City of Goodness or Bank Details" },
+      { "value": "Community Digest / White Bird", "label": "Community Digest Article or White Bird Literary Submission" },
+      { "value": "Partnership or Governance", "label": "Local Partnership, Governance Document Request or Press" }
+    ],
+    "nameLabel": "Your full name",
+    "emailLabel": "Your email address",
+    "messageLabel": "Your message",
+    "gdprLabel": "I agree that Ukrainian Heritage, Art & Music Centre (Ukrainian HAM) may use these details solely to reply to my enquiry in line with UK GDPR.",
+    "submitBtn": "Send Message"
+  },
+  "team": {
+    "metaTitle": "Our Team | Ukrainian Heritage, Art & Music Centre (Ukrainian HAM)",
+    "metaDesc": "Meet the three trustees and twenty key volunteers, coordinators, mentors, and ambassadors leading Ukrainian HAM in Cambridge.",
+    "breadcrumb": "Our Team",
+    "eyebrow": "People behind Ukrainian HAM",
+    "title": "Our Team",
+    "lead": "Ukrainian Heritage, Art & Music Centre (Ukrainian HAM) is led by three trustees and a dedicated circle of community mentors, educators, cultural organisers, and volunteer coordinators across Cambridge and Cambridgeshire.",
+    "trusteesTitle": "Board of Trustees",
+    "trusteesLead": "Our three trustees uphold our Constitution, charitable Objects, safeguarding standards, and public benefit accountability.",
+    "trustees": [
+      {
+        "name": "Alla Madich",
+        "role": "Trustee, CEO",
+        "credentials": "DSc, PhD. Researcher in Biotechnology: Transgenic Technologist"
+      },
+      {
+        "name": "Iryna Zvarych",
+        "role": "Trustee, Event Manager",
+        "credentials": "MSc, Ved Med in profession"
+      },
+      {
+        "name": "Kateryna Nadopta",
+        "role": "Trustee, Event coordinator",
+        "credentials": "MSc, BioMedical Analyst in profession"
+      }
+    ],
+    "keyPeopleTitle": "Our Key People",
+    "keyPeopleLead": "Mentors, programme leads, cultural coordinators, volunteer specialists, and ambassadors who bring our Cambridge initiatives to life.",
+    "keyPeople": [
+      {
+        "name": "Nadia Lokhmotova",
+        "role": "Mentor, executive member"
+      },
+      {
+        "name": "Thomas Kugler",
+        "role": "Mentor, executive member"
+      },
+      {
+        "name": "Vitalii Rozhdaiev",
+        "role": "The Chairman of Ukrainian Historical- Literature CoffeShop, Official Head of the \"White Bird\" Literary Consent Committee"
+      },
+      {
+        "name": "Iryna Madich",
+        "role": "Mentor, Event coordinator, design manager"
+      },
+      {
+        "name": "Lubov Grebishkova",
+        "role": "Mentor, Volunteer coordinator and Ukrainian HAM ambassador"
+      },
+      {
+        "name": "Olesia Shkafarak",
+        "role": "Ukrainian Language and culture Course coordinator"
+      },
+      {
+        "name": "Tetiana Gora",
+        "role": "Ukrainian Language & Culture course executive member, Ukrainian HAM ambassador"
+      },
+      {
+        "name": "Oleksandr Gagaiev",
+        "role": "Mentor, Technical support coordinator"
+      },
+      {
+        "name": "Natali Melnik",
+        "role": "Cathering and community pantry coordinator"
+      },
+      {
+        "name": "Natalia Zeliazkova",
+        "role": "Catering coordinator, Executive member"
+      },
+      {
+        "name": "Olena Buga",
+        "role": "Catherine coordinator, Executive member"
+      },
+      {
+        "name": "Olia Goronovych",
+        "role": "Official secretary of the \"White Bird\" Literature Consent Committee",
+        "credentials": "Official Digital video producer in profession"
+      },
+      {
+        "name": "Yulia Dorokhova",
+        "role": "Mentor, Volunteer Solicitor, Ambassador of Ukrainian HAM for Ukrainian platform in European Women Organisation",
+        "credentials": "Lawyer in profession"
+      },
+      {
+        "name": "Tamara Honcharova",
+        "role": "Executive member, Ukrainian HAM Ambassador"
+      },
+      {
+        "name": "Hanna Skakun",
+        "role": "Executive member, Ukrainian HAM ambassador"
+      },
+      {
+        "name": "Nataliia Rezunenko",
+        "role": "Volunteer coordinator"
+      },
+      {
+        "name": "Ludmyla Tykchonovska",
+        "role": "Fitness-Dance club for Youth, Fitness- Rhythmic for Elderly",
+        "credentials": "Official certified trainer by profession"
+      },
+      {
+        "name": "Mike Gorodetsky",
+        "role": "Mentor, Coordinator of IT school for Seniors"
+      },
+      {
+        "name": "Stas Gorodetsky",
+        "role": "Editor-in-Chief, IT design executive member"
+      },
+      {
+        "name": "Olena Lukina",
+        "role": "Volunteer coordinator",
+        "credentials": "Administrator of Cambridge Ukrainian Language School (CULS), Robinson way CB2 0SZ"
+      }
+    ],
+    "ctaTitle": "Join Our Community Team",
+    "ctaText": "Whether you can offer 2 hours a month as an event host, mentor, translator, or visiting artist, we warmly welcome new volunteers across Cambridge and Cambridgeshire.",
+    "ctaPrimary": "Explore Volunteer Roles",
+    "ctaSecondary": "Contact Our Team"
+  },
+  "history": {
+    "metaTitle": "Our History & Charitable Evidence Archive | Ukrainian HAM",
+    "metaDesc": "Chronological archive of Ukrainian HAM's community events, concerts, cultural marches, and charitable commendations demonstrating public benefit since 2022.",
+    "breadcrumb": "Our History",
+    "eyebrow": "Chronological evidence archive",
+    "title": "Our History",
+    "lead": "A living chronological record of Ukrainian HAM's cultural, educational, and humanitarian milestones since 2022, documenting dates, venues, community participation, and charitable public benefit across Cambridge and the UK.",
+    "coverImage": "history-banner.jpg",
+    "coverAlt": "Bright yellow sunflower against a blue sky paired with a traditional red-and-black Ukrainian vyshyvanka embroidery pattern",
+    "metaLabels": {
+      "date": "Date",
+      "venue": "Location",
+      "attendance": "Participants / Reach"
+    },
+    "entriesTitle": "Documented Milestones",
+    "entriesLead": "Each archive record pairs verified dates, venues, and participation context with original community recordings, photographs, and commendations.",
+    "entries": [
+      {
+        "id": "downing-site-church-feb-2023",
+        "date": "23 February 2023",
+        "venue": "Downing Site Church, Cambridge",
+        "attendance": "Children's choir \"Little Voices\" & large British adult choir",
+        "title": "Commemorative Concert: First Anniversary of the War",
+        "summary": "Children choir \"Little voices\" - conductor Iryna Madich participates in the concert of a large adult choir in Downing Site Church, 23 Feb 2023, the Commemorative Tragical Date of First Year of the War.",
+        "mediaLayout": "landscape-pair",
+        "media": [
+          {
+            "type": "video",
+            "src": "history-downing-choir-children.mp4",
+            "poster": "history-downing-choir-children-poster.jpg",
+            "width": 832,
+            "height": 464,
+            "caption": "Children's choir \"Little Voices\" (conductor Iryna Madich) performing in vyshyvankas at Downing Site Church"
+          },
+          {
+            "type": "video",
+            "src": "history-downing-choir-adults.mp4",
+            "poster": "history-downing-choir-adults-poster.jpg",
+            "width": 832,
+            "height": 464,
+            "caption": "Large adult choir performing during the commemorative concert at Downing Site Church"
+          }
+        ]
+      },
+      {
+        "id": "london-vyshyvanka-march-2023",
+        "date": "May 2023",
+        "venue": "Central London, UK (Cambridge Delegation)",
+        "attendance": "Ukrainian HAM Cambridge delegation & wider UK marchers",
+        "title": "London March on Vyshyvanka Day 2023",
+        "summary": "Ukrainian HAM takes a part in London March on Vyshyvsnka Day 2023 leading the Ukrainians arrived to London from Cambridge",
+        "mediaLayout": "portrait-pair",
+        "media": [
+          {
+            "type": "video",
+            "src": "history-london-vyshyvanka-2023.mp4",
+            "poster": "history-london-vyshyvanka-2023-poster.jpg",
+            "width": 576,
+            "height": 1024,
+            "caption": "Video from the Vyshyvanka Day 2023 march in central London"
+          },
+          {
+            "type": "image",
+            "src": "history-london-vyshyvanka-2023.jpg",
+            "width": 576,
+            "height": 1280,
+            "alt": "Ukrainian HAM representatives from Cambridge holding a large blue-and-yellow Ukrainian flag while leading the London Vyshyvanka Day March 2023",
+            "caption": "Ukrainian HAM representatives leading the Cambridge group in London"
+          }
+        ]
+      },
+      {
+        "id": "edutainment-uk-2024-commendation",
+        "date": "December 2024",
+        "venue": "Cambridge & London, UK",
+        "attendance": "30 war-orphaned Ukrainian children",
+        "title": "Certificate of Commendation: Edutainment UK 2024",
+        "summary": "Charity Fund \"International Association for Support of Ukraine\" (Head of the Fund: Olha Durbak, London, December 2024) awarded a Certificate of Commendation to the Ukrainian Community in Cambridge for supporting the international charitable children's project \"Edutainment UK 2024\". Thanks to community support, 30 orphaned children whose parents died defending Ukraine visited Great Britain, explored English culture and history, connected with British peers, and restored their emotional wellbeing.",
+        "mediaLayout": "document-single",
+        "media": [
+          {
+            "type": "image",
+            "src": "history-edutainment-certificate-2024.jpg",
+            "width": 1080,
+            "height": 1440,
+            "alt": "Framed Certificate of Commendation from Charity Fund International Association for Support of Ukraine to the Ukrainian Community in Cambridge for Edutainment UK 2024 supporting 30 war-orphaned children, signed by Olha Durbak in London, December 2024",
+            "caption": "Official Certificate of Commendation awarded to the Ukrainian Community in Cambridge (London, December 2024)"
+          }
+        ]
+      }
+    ],
+    "archiveNoteTitle": "Ongoing Historical Archive (2022 - 2026)",
+    "archiveNoteBody": "Our archive is continuously expanding as we catalogue photographs, concert recordings, attendance records, and community milestones from November 2022 onward in support of public transparency and UK Charity Commission registration.",
+    "archiveCtaPrimary": "View Governance & Objects",
+    "archiveCtaSecondary": "Explore All 16 Projects"
+  }
+}

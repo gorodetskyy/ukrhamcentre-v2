@@ -17,6 +17,7 @@
   <link rel="icon" type="image/png" href="../../assets/images/favicon.png">
   <link rel="stylesheet" href="../../assets/css/tokens.css?v=6f2618a1">
   <link rel="stylesheet" href="../../assets/css/main.css?v=9f8469c2">
+  <link rel="stylesheet" href="../../assets/css/editor.css?v=c3b1cac9">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -321,8 +322,8 @@
 
   <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
 
-  <main id="main-content">
-<section class="page-hero">
+  <main id="main-content" data-ham-page="volunteer" data-ham-lang="uk" data-ham-root="../../" data-data-ver="c9396608-5ddd4e50">
+<section class="page-hero" data-ham-region="page-hero">
   <div class="container">
     <nav aria-label="Навігаційний ланцюжок">
   <ol class="breadcrumbs">
@@ -337,7 +338,7 @@
   </div>
 </section>
 
-<section class="band band--white" id="roles">
+<section class="band band--white" id="roles" data-ham-region="volunteer-roles">
   <div class="container">
     <div class="band-head">
       <div class="band-head__copy">
@@ -381,7 +382,7 @@
   </div>
 </section>
 
-<section class="band band--dark" id="onboarding">
+<section class="band band--dark" id="onboarding" data-ham-region="volunteer-onboarding">
   <div class="container">
     <div class="band-head">
       <div class="band-head__copy">
@@ -419,7 +420,7 @@
   </div>
 </section>
 
-<section class="band band--white" id="support">
+<section class="band band--white" id="support" data-ham-region="volunteer-support">
   <div class="container">
     <div class="split-spread split-spread--reverse">
       <div class="split-spread__copy">
@@ -436,7 +437,7 @@
   </div>
 </section>
 
-<section class="band band--paper" id="faq">
+<section class="band band--paper" id="faq" data-ham-region="volunteer-faq">
   <div class="container container--narrow">
     <div class="band-head">
       <div class="band-head__copy">
@@ -542,7 +543,10 @@
           <span>Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM), Кембридж, Велика Британія.</span>
           <span class="footer-credit">Фотографія на головній: Peter Nixon, архів української громади Кембриджа.</span>
         </div>
-        <button type="button" class="footer-cookie-btn" data-consent-reopen>Налаштування cookies</button>
+        <div class="footer-bottom__actions">
+          <button type="button" class="footer-cookie-btn" data-consent-reopen>Налаштування cookies</button>
+          <button type="button" class="footer-admin-btn" data-admin-trigger>Адмін-панель</button>
+        </div>
       </div>
     </div>
   </footer>
@@ -557,6 +561,7 @@
   </aside>
 
   <script src="../../assets/js/consent.js?v=51acaa78" defer></script>
-  <script src="../../assets/js/app.js?v=1744e315" defer></script>
+  <script src="../../assets/js/app.js?v=71a40593" defer></script>
+  <script src="../../assets/js/editor.js?v=ca4c344b" defer></script>
 </body>
 </html>

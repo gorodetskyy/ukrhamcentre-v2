@@ -17,6 +17,7 @@
   <link rel="icon" type="image/png" href="../../assets/images/favicon.png">
   <link rel="stylesheet" href="../../assets/css/tokens.css?v=6f2618a1">
   <link rel="stylesheet" href="../../assets/css/main.css?v=9f8469c2">
+  <link rel="stylesheet" href="../../assets/css/editor.css?v=c3b1cac9">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -278,8 +279,8 @@
 
   <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
 
-  <main id="main-content">
-<section class="page-hero">
+  <main id="main-content" data-ham-page="history" data-ham-lang="en" data-ham-root="../../" data-data-ver="c9396608-5ddd4e50">
+<section class="page-hero" data-ham-region="page-hero">
   <div class="container">
     <div class="page-hero__split">
   <div class="page-hero__copy">
@@ -302,7 +303,7 @@
   </div>
 </section>
 
-<section class="band band--white" id="milestones">
+<section class="band band--white" id="milestones" data-ham-region="history-milestones">
   <div class="container">
     <div class="band-head">
       <div class="band-head__copy">
@@ -430,7 +431,7 @@
   </div>
 </section>
 
-<section class="band band--paper">
+<section class="band band--paper" data-ham-region="history-note">
   <div class="container">
     <div class="callout">
       <div class="callout__body">
@@ -528,7 +529,10 @@
           <span>Ukrainian Heritage, Art &amp; Music Centre (Ukrainian HAM), Cambridge, United Kingdom.</span>
           <span class="footer-credit">Hero photograph by Peter Nixon, Cambridge Ukrainian community archive.</span>
         </div>
-        <button type="button" class="footer-cookie-btn" data-consent-reopen>Cookie settings</button>
+        <div class="footer-bottom__actions">
+          <button type="button" class="footer-cookie-btn" data-consent-reopen>Cookie settings</button>
+          <button type="button" class="footer-admin-btn" data-admin-trigger>Admin</button>
+        </div>
       </div>
     </div>
   </footer>
@@ -543,6 +547,7 @@
   </aside>
 
   <script src="../../assets/js/consent.js?v=51acaa78" defer></script>
-  <script src="../../assets/js/app.js?v=1744e315" defer></script>
+  <script src="../../assets/js/app.js?v=71a40593" defer></script>
+  <script src="../../assets/js/editor.js?v=ca4c344b" defer></script>
 </body>
 </html>
